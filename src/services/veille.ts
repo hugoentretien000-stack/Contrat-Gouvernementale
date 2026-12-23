@@ -211,6 +211,17 @@ export function mettreAJour(etat: Etat, lectures: Lecture[], suivi: Suivi = {}, 
   };
 }
 
+/** Lit un export de la base de la page (un objet par ligne : id, data) ou un simple fichier JSON (clé vide). */
+export function documents(texte: string): Record<string, Record<string, unknown>> {
+  if (!texte.trim()) return {};
+  try {
+    const seul = JSON.parse(texte);
+    return 'id' in seul && 'data' in seul ? { [seul.id]: seul.data } : { '': seul };
+  } catch {
+    return Object.fromEntries(texte.trim().split(/\r?\n/).map((l) => JSON.parse(l)).map((d) => [d.id, d.data]));
+  }
+}
+
 const echapper = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const moment = (v: string | null | undefined) => (v ? afficherMoment(new Date(v)) : 'Non précisé');
 const TITRES: Record<Alerte['type'], string> = { nouveau: 'Nouveau', report: 'Date de fermeture changée', annule: 'Annulé', rappel: 'Ferme bientôt' };

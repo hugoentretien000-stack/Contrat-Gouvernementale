@@ -14,6 +14,8 @@ Mis à jour le 23 décembre 2026. **Règle :** rien n'est « vérifié » sans a
 | Site sur téléphone et ordinateur | 13 pages avec les vraies données : aucune erreur, aucun débordement, 2,0 s au premier chargement et moins de 1,5 s ensuite. Captures dans `prive/captures/`. |
 | Connexion, double vérification, isolation des données | Tests automatisés. |
 | Exportation et reconstruction | Archive de 11,6 Mo. Reconstruction dans un dossier et une base neufs, sans cache Docker : **80 secondes** (cible : 30 minutes). 37 tables et 24 504 avis identiques, puis tous les tests réussis dans le projet reconstruit. |
+| **Veille en service, sans serveur** | Page privée remplie avec les vraies données et vraie alerte reçue dans le Gmail de Hugo le 23 décembre 2026. Voir `VEILLE.md`. |
+| Règle « 4 étages ou moins » | 25 cas réels testés. Sur les 175 avis de vitres de l'historique : 61 conviennent, 101 ont une hauteur à confirmer, 13 sont trop hauts. |
 | Dépôt public sans renseignement privé | `npm run verifier` refuse tout ce qui figure dans la liste privée ; essai fait avec un vrai numéro. |
 | Installation d'un serveur en une commande | Essayée dans un Ubuntu 24.04 neuf : installation neuve en 85 s, relance sans doublon, HTTPS, connexion dans un navigateur, pare-feu avec le bon port SSH. **Certificat public et vrai serveur pas encore essayés.** |
 | Seuils et tarifs datés | 12 valeurs confirmées à la source officielle, affichées dans Surveillance. |
@@ -32,10 +34,10 @@ Mis à jour le 23 décembre 2026. **Règle :** rien n'est « vérifié » sans a
 | Quoi | Accès requis |
 |---|---|
 | Mise en ligne et adresse du site | Serveur et domaine |
-| Alerte réelle sur le téléphone de Hugo | Compte d'envoi de courriels |
+| Alertes envoyées par le site complet | Compte d'envoi de courriels (la veille passe déjà par le Gmail de Hugo) |
 | Alertes officielles du SEAO | Abonnement |
 
-**La phase 1 n'est donc pas terminée.** Critères : reconstruction réussie ✔ ; vrais avis en production ✘ ; vraie alerte reçue par Hugo ✘.
+**La phase 1 n'est donc pas terminée.** Critères : reconstruction réussie ✔ ; vrais avis en production ✘ ; vraie alerte envoyée à Hugo ✔ (par la veille, pas encore par le site).
 
 ## Non commencé
 Phases 2 à 6, dans l'ordre de `docs/TACHES.md` : courriels du SEAO, lecture des documents et exigences, score d'admissibilité, préparation des soumissions, calcul des coûts, Gmail.

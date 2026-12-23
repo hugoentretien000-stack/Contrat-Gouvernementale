@@ -20,7 +20,9 @@ AchatsCanada ──────────┘        └──> courriel (SMTP)
 - **Phase 0 : terminée.** Sources testées, décisions prises, continuité en place.
 - **Phase 1 : construite et prouvée en local.** Vraies données, vraie détection, courriel reçu dans une boîte d'essai, reconstruction complète en 80 secondes.
 - **Dépôt GitHub :** `hugoentretien000-stack/Contrat-Gouvernementale`, **public**, branche `main` (D-015).
-- **Ce qui bloque la fin de la phase 1 :** les accès de Hugo (`docs/ACCES.md`). Rien n'est en ligne.
+- **En service dès maintenant, sans serveur :** page privée, vérification les matins de semaine et courriel dans le Gmail de Hugo (`docs/VEILLE.md`).
+- **Règle de Hugo :** vitres seulement, bâtiments de 4 étages ou moins (D-016).
+- **Ce qui bloque la fin de la phase 1 :** les accès de Hugo (`docs/ACCES.md`). Le site complet n'est pas en ligne.
 
 ## Prochaine action
 Première tâche ouverte de `docs/TACHES.md`. Si les accès ne sont pas encore là, avancer la phase 2 : tâches 8, 9, 10 et 11.

@@ -10,12 +10,18 @@ import { parseArgs } from 'node:util';
 import type { AvisNormalise } from '../src/sources/types';
 import type { Connecteur } from '../src/services/collecte';
 import { telecharger } from '../src/services/telechargement';
-import { ETAT_VIDE, mettreAJour, rediger, type Etat, type EtatSource, type Lecture, type Suivi } from '../src/services/veille';
+import { documents, ETAT_VIDE, mettreAJour, rediger, type Etat, type EtatSource, type Lecture, type Suivi } from '../src/services/veille';
 import { CONNECTEURS } from '../src/sources/index';
 import { REGISTRE } from '../src/sources/registre';
 
 const { values: o } = parseArgs({ options: { veille: { type: 'string' }, contrats: { type: 'string' }, suivi: { type: 'string' }, page: { type: 'string', default: '' }, sortie: { type: 'string', default: 'donnees/veille' } } });
-const json = async (chemin?: string) => (chemin && existsSync(chemin) ? JSON.parse(await readFile(chemin, 'utf8')) : null);
+const lire = async (chemin?: string) => {
+  if (!chemin) return {};
+  // Un état annoncé mais introuvable ferait tout renvoyer comme nouveau : mieux vaut s'arrêter.
+  if (!existsSync(chemin)) throw new Error(`Fichier introuvable : ${chemin}`);
+  return documents(await readFile(chemin, 'utf8'));
+};
+const premier = (d: Record<string, Record<string, unknown>>) => Object.values(d)[0] as Record<string, any> | undefined;
 const maintenant = new Date();
 /** Au-delà, la source a sans doute republié tout son historique : on lit les plus récents seulement. */
 const FICHIERS_MAX = 6;
@@ -47,10 +53,10 @@ async function lireSource(k: Connecteur, ancien: EtatSource | undefined): Promis
   return { avis, etat: { verifieLe: quand, nouveauteLe: avis.length > 0 ? quand : (ancien?.nouveauteLe ?? null), erreur: null, fichiers } };
 }
 
-const veille = await json(o.veille);
-const anciensContrats = await json(o.contrats);
+const veille = premier(await lire(o.veille));
+const anciensContrats = premier(await lire(o.contrats));
 const etat: Etat = { ...ETAT_VIDE, ...veille, contrats: anciensContrats?.contrats ?? [] };
-const suivi: Suivi = (await json(o.suivi)) ?? {};
+const suivi = (await lire(o.suivi)) as Suivi;
 
 const lectures: Lecture[] = [];
 const sources = { ...etat.sources };

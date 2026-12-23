@@ -58,3 +58,12 @@ Tout vient d'images officielles. `pg_dump` est copié de l'image PostgreSQL : m�
 
 ## D-015 : dépôt public, renseignements privés hors de Git (2026-12-23)
 Hugo a choisi de garder le dépôt GitHub public. Le mandat complet, la conversation, les captures, les coordonnées et les contrats visés vont donc dans `prive/`, ignoré par Git et transporté seulement par l'archive. L'historique publié repart d'un seul commit propre ; l'historique complet est dans `prive/historique-complet.bundle`. `npm run verifier` refuse tout fichier de `prive/` et tout renseignement de la liste `prive/a-ne-pas-publier.txt`. Remplace la règle du dépôt privé du mandat.
+
+## D-016 : vitres seulement, 4 étages ou moins (2026-12-23)
+Consigne de Hugo : petits commerces et établissements (écoles, palais de justice, hôtels de ville, postes de police), jamais d'immeubles de plus de 4 étages. L'entretien ménager sans vitres n'est plus présenté comme une occasion ; il reste consultable avec le motif. Deux tests ont été changés parce que la règle a changé. Les avis donnent rarement la hauteur : elle est « à confirmer », jamais devinée. Remplace la partie « services secondaires » du mandat.
+
+## D-017 : veille sans serveur en attendant l'hébergement (2026-12-23)
+Hugo demande que tout soit pris en charge sans rien acheter lui-même. Aucun hébergement gratuit permis ne convient (D-002). Une tâche programmée dans son compte Claude lit les sources, met à jour une page privée et lui écrit dans son propre Gmail. Mêmes règles que le site, état en JSON, aucun coût.
+
+## D-018 : une publication remplace les contrats de la précédente (2026-12-23)
+Le SEAO republie un contrat sous un nouveau numéro : les additionner doublait les montants (260 cas ou plus trouvés dans la vraie base). Chaque publication contient la liste complète, donc elle remplace l'ancienne.

@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 import { avisSynthetique } from '../aide/avis';
-import { ETAT_VIDE, mettreAJour, rediger, type Etat } from '@/services/veille';
+import { documents, ETAT_VIDE, mettreAJour, rediger, type Etat } from '@/services/veille';
 import type { AvisNormalise } from '@/sources/types';
 
 const jour = new Date('2026-12-02T12:00:00Z');
@@ -93,4 +93,11 @@ describe('veille sans serveur', () => {
     expect(c.objet).toContain('Lavage de vitres');
     expect(c.texte).toContain('https://exemple.invalid/avis/1');
   });
+});
+
+test('relit les documents exportés par la page, un par ligne, ou un simple fichier JSON', () => {
+  expect(documents('{"notice":"…","id":"veille","data":{"ouverts":[]},"version":3}\n{"id":"b","data":{"decision":"passer"},"version":1}\n')).toEqual({ veille: { ouverts: [] }, b: { decision: 'passer' } });
+  expect(documents('{\n "ouverts": []\n}')).toEqual({ '': { ouverts: [] } });
+  expect(documents('')).toEqual({});
+  expect(() => documents('pas du JSON')).toThrow();
 });
