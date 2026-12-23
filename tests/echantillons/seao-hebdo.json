@@ -1,0 +1,1516 @@
+{
+ "uri": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/0db816e2-0b4a-4ec4-9497-2abae5cd66c0/download/hebdo_20261214_20261220.json",
+ "version": "1.1",
+ "publishedDate": "2026-12-21T01:18:13-05:00",
+ "publisher": {
+  "name": "Secrétariat du Conseil du trésor"
+ },
+ "license": "https://www.donneesquebec.ca/fr/licence/#cc-by",
+ "publicationPolicy": "https://www.donneesquebec.ca/recherche/dataset/systeme-electronique-dappel-doffres-seao#fiche_descriptive",
+ "releases": [
+  {
+   "ocid": "ocds-ec9k95-20179888",
+   "id": "20261216164712",
+   "date": "2026-10-29T10:02:01-04:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Centre de services scolaire de Montréal / BDA",
+     "id": "OP-81374",
+     "address": {
+      "streetAddress": "5100, rue Sherbrooke Est, 1er étage,",
+      "locality": "Montréal",
+      "region": "QC",
+      "postalCode": "H1V3R9",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Centre de services scolaire de Montréal / BDA",
+    "id": "OP-81374"
+   },
+   "tender": {
+    "id": "15-631P",
+    "title": "Lavage de vitres - 2 lots",
+    "status": "active",
+    "procuringEntity": {
+     "name": "Centre de services scolaire de Montréal / BDA",
+     "id": "OP-81374"
+    },
+    "items": [
+     {
+      "id": "S9",
+      "description": "S9 - Entretien, réparation, modification, réfection et installation de biens et d’équipement",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "76111504",
+       "description": "Nettoyage de vitres ou de stores"
+      }
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2026-10-29T10:02:01-04:00",
+     "endDate": "2027-01-11T14:00:00-05:00",
+     "durationInDay": 74
+    },
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=45680513-6d6e-44c6-999d-83cf4c8cca1e"
+     }
+    ]
+   },
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20178766",
+   "id": "20261218161459",
+   "date": "2026-10-23T13:33:49-04:00",
+   "tag": [
+    "awardUpdate",
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Loto-Québec .",
+     "id": "OP-70835",
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    },
+    {
+     "name": "Performance Window Cleaning",
+     "id": "FO-76990",
+     "address": {
+      "streetAddress": "532 Montreal Rd,, Suite 255",
+      "region": "ON",
+      "postalCode": "K1K4R4",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "supplier"
+     ]
+    }
+   ],
+   "buyer": {
+    "name": "Loto-Québec .",
+    "id": "OP-70835"
+   },
+   "tender": {
+    "id": "26-533",
+    "title": "26-533 (MAG) Service de lavage des vitres et autres travaux d’entretien effectués en hauteur pour le casino et le Hilton du Lac-Leamy",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Loto-Québec .",
+     "id": "OP-70835"
+    },
+    "items": [
+     {
+      "id": "S9",
+      "description": "S9 - Entretien, réparation, modification, réfection et installation de biens et d’équipement",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "76111504",
+       "description": "Nettoyage de vitres ou de stores"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "UNSPSC",
+        "id": "76110000",
+        "description": "Nettoyage et entretien"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "76111501",
+        "description": "Nettoyage d’édifices"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2026-10-23T13:33:49-04:00",
+     "endDate": "2026-11-20T14:00:00-05:00",
+     "durationInDay": 28
+    },
+    "numberOfTenderers": 1,
+    "tenderers": [
+     {
+      "id": "FO-76990",
+      "name": "Performance Window Cleaning"
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=57cf6fc1-bcb7-4b82-bb9b-ea7752a042f6"
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "20186099",
+     "status": "active",
+     "date": "2026-12-18T00:00:00-05:00",
+     "value": {
+      "amount": 1241730.0,
+      "currency": "CAD",
+      "totalAmount": 1241730
+     },
+     "suppliers": [
+      {
+       "name": "Performance Window Cleaning",
+       "id": "FO-76990"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "20186099",
+     "awardID": "20186099",
+     "status": "active",
+     "period": {
+      "endDate": "2031-04-18T01:00:00-04:00"
+     },
+     "value": {
+      "amount": 1241730.0,
+      "currency": "CAD"
+     },
+     "dateSigned": "2026-12-18T00:00:00-05:00"
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20111789",
+   "id": "20261216063035",
+   "date": "2025-12-15T15:57:15-05:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ville de Delson",
+     "id": "OP-2629",
+     "address": {
+      "streetAddress": "61, rue Beauvais,",
+      "locality": "Delson",
+      "region": "QC",
+      "postalCode": "J5B1W5",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "1"
+     }
+    },
+    {
+     "name": "LAVAGE DE VITRES IMPECCABLE INC.",
+     "id": "FO-1169705077",
+     "address": {
+      "streetAddress": "1752, rue de Moncours,",
+      "locality": "Chambly",
+      "region": "QC",
+      "postalCode": "J3L0T1",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1169705077"
+     }
+    },
+    {
+     "name": "CARRERA SERVICES",
+     "id": "FO-2273834772",
+     "address": {
+      "streetAddress": "2-40, rue Lautrec,",
+      "locality": "Châteauguay",
+      "region": "QC",
+      "postalCode": "J6K0C2",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "supplier"
+     ],
+     "details": {
+      "neq": "2273834772"
+     }
+    },
+    {
+     "name": "lavagerivesud.ca",
+     "id": "FO-1169203685",
+     "address": {
+      "streetAddress": "3340, terr. Repentigny,",
+      "locality": "Longueuil",
+      "region": "QC",
+      "postalCode": "J4L3P6",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1169203685"
+     }
+    },
+    {
+     "name": "Services ID-O",
+     "id": "FO-1169275667",
+     "address": {
+      "streetAddress": "22, rue Industrielle,",
+      "locality": "Delson",
+      "region": "QC",
+      "postalCode": "J5B1V8",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1169275667"
+     }
+    },
+    {
+     "name": "Vitres.Net",
+     "id": "FO-1177042398",
+     "address": {
+      "streetAddress": "62, rue Melrose,",
+      "locality": "Delson",
+      "region": "QC",
+      "postalCode": "J5B2C6",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1177042398"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Ville de Delson",
+    "id": "OP-2629"
+   },
+   "tender": {
+    "id": "2025-12-520",
+    "title": "Nettoyage des vitres des bâtiments municipaux pour l'année 2026 et deux années optionnelles",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Ville de Delson",
+     "id": "OP-2629"
+    },
+    "items": [
+     {
+      "id": "S9",
+      "description": "S9 - Entretien, réparation, modification, réfection et installation de biens et d’équipement",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "76111504",
+       "description": "Nettoyage de vitres ou de stores"
+      }
+     }
+    ],
+    "procurementMethod": "limited",
+    "procurementMethodDetails": "Contrat à la suite d'un appel d’offres sur invitation",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2025-12-15T15:57:15-05:00"
+    },
+    "numberOfTenderers": 5,
+    "tenderers": [
+     {
+      "id": "FO-1169705077",
+      "name": "LAVAGE DE VITRES IMPECCABLE INC."
+     },
+     {
+      "id": "FO-2273834772",
+      "name": "CARRERA SERVICES"
+     },
+     {
+      "id": "FO-1169203685",
+      "name": "lavagerivesud.ca"
+     },
+     {
+      "id": "FO-1169275667",
+      "name": "Services ID-O"
+     },
+     {
+      "id": "FO-1177042398",
+      "name": "Vitres.Net"
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=24192794-efe4-4a86-82be-4efea3b47783"
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-2273834772",
+     "value": 27038.19,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1169275667",
+     "value": 39802.19,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1177042398",
+     "value": 34423.52,
+     "valueUnit": "1"
+    }
+   ],
+   "awards": [
+    {
+     "id": "20110081",
+     "status": "active",
+     "date": "2025-12-09T00:00:00-05:00",
+     "value": {
+      "amount": 27038.19,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "name": "CARRERA SERVICES",
+       "id": "FO-2273834772"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "20110081",
+     "awardID": "20110081",
+     "status": "active",
+     "value": {
+      "amount": 27038.19,
+      "currency": "CAD"
+     },
+     "dateSigned": "2025-12-09T00:00:00-05:00"
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20093062",
+   "id": "20261220063040",
+   "date": "2025-09-05T17:58:56-04:00",
+   "tag": [
+    "tenderCancellation"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
+     "id": "OP-13474",
+     "address": {
+      "streetAddress": "700, boul.René-Lévesque Est, 2e étage,",
+      "locality": "Québec",
+      "region": "QC",
+      "postalCode": "G1R5H1",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
+    "id": "OP-13474"
+   },
+   "tender": {
+    "id": "9303-25-0301",
+    "title": "9303-25-0301 – Fourniture et installation de systèmes de signalisation automatisée pour des passages à niveau du Chemin de fer Québec Central",
+    "status": "cancelled",
+    "procuringEntity": {
+     "name": "Ministère des Transports et de la Mobilité durable (Direction générale de la gestion contractuelle)",
+     "id": "OP-13474"
+    },
+    "items": [
+     {
+      "id": "C02",
+      "description": "C02 - Ouvrages de génie civil",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "72103300",
+       "description": "Entretien et réparation d’infrastructures routières"
+      }
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "works",
+    "additionalProcurementCategories": [
+     "Travaux de construction"
+    ],
+    "tenderPeriod": {
+     "startDate": "2025-09-05T17:58:56-04:00",
+     "endDate": "2025-12-19T11:05:50-05:00",
+     "durationInDay": 104
+    },
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=ea3e343a-7d73-4786-a3fe-a7f1d6edfed8"
+     }
+    ]
+   },
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-1740286",
+   "id": "20261216150130",
+   "date": "2026-12-16T09:59:22-05:00",
+   "tag": [
+    "contractTermination"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ville de Montmagny",
+     "id": "OP-81796",
+     "address": {
+      "streetAddress": "143, rue St-Jean-Baptiste Est,",
+      "locality": "Montmagny",
+      "region": "QC",
+      "postalCode": "G5V1K4",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "1"
+     }
+    },
+    {
+     "name": "9430-0506 Québec inc.",
+     "id": "FO-1176007947",
+     "address": {
+      "streetAddress": "861, Boulevard Taché Ouest,",
+      "locality": "Montmagny",
+      "region": "QC",
+      "postalCode": "G5V3R8",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "supplier"
+     ],
+     "details": {
+      "neq": "1176007947"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Ville de Montmagny",
+    "id": "OP-81796"
+   },
+   "tender": {
+    "id": "VM2022-13(G)",
+    "title": "Déneigement des entrées de bâtiments et passages piétonniers",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Ville de Montmagny",
+     "id": "OP-81796"
+    },
+    "items": [
+     {
+      "id": "S14",
+      "description": "S14 - Services publics",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "72102903",
+       "description": "Déneigement des toitures, entrées et stationnements"
+      }
+     }
+    ],
+    "procurementMethod": "direct",
+    "procurementMethodDetails": "Contrat de gré à gré",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2026-12-16T09:59:22-05:00"
+    },
+    "numberOfTenderers": 1,
+    "tenderers": [
+     {
+      "id": "FO-1176007947",
+      "name": "9430-0506 Québec inc."
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=3790b7cc-6767-4fc0-bc5c-496bd1953f4b"
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "20183838",
+     "status": "active",
+     "date": "2025-04-15T00:00:00-04:00",
+     "value": {
+      "amount": 59134.51,
+      "currency": "CAD",
+      "totalAmount": 59134.51
+     },
+     "suppliers": [
+      {
+       "name": "9430-0506 Québec inc.",
+       "id": "FO-1176007947"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "20183838",
+     "awardID": "20183838",
+     "status": "terminated",
+     "period": {
+      "endDate": "2025-04-16T00:00:00-04:00"
+     },
+     "value": {
+      "amount": 59134.51,
+      "currency": "CAD"
+     },
+     "dateSigned": "2025-04-15T00:00:00-04:00"
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-1451779",
+   "id": "20261217204854",
+   "date": "2021-02-11T16:14:19-05:00",
+   "tag": [
+    "contractUpdate",
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ville de Trois-Rivières",
+     "id": "OP-70432",
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "1"
+     }
+    },
+    {
+     "name": "Les jardins W.G. Charlebois inc.",
+     "id": "FO-1142441774",
+     "address": {
+      "streetAddress": ",",
+      "region": "QC",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1142441774"
+     }
+    },
+    {
+     "name": "Gestion Horticole Normand Francoeur inc.",
+     "id": "FO-1145774536",
+     "address": {
+      "streetAddress": ",",
+      "region": "QC",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "supplier"
+     ],
+     "details": {
+      "neq": "1145774536"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Ville de Trois-Rivières",
+    "id": "OP-70432"
+   },
+   "tender": {
+    "id": "1421-29-539",
+    "title": "Fourniture de fleurs et de plants de mosaïque",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Ville de Trois-Rivières",
+     "id": "OP-70432"
+    },
+    "procurementMethod": "limited",
+    "procurementMethodDetails": "Contrat à la suite d'un appel d’offres sur invitation",
+    "additionalProcurementCategories": [
+     "Autres"
+    ],
+    "tenderPeriod": {
+     "startDate": "2021-02-11T16:14:19-05:00"
+    },
+    "numberOfTenderers": 2,
+    "tenderers": [
+     {
+      "id": "FO-1142441774",
+      "name": "Les jardins W.G. Charlebois inc."
+     },
+     {
+      "id": "FO-1145774536",
+      "name": "Gestion Horticole Normand Francoeur inc."
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=f43e6f0e-8767-4bf3-9ee8-60d28c9bebd5"
+     }
+    ],
+    "lots": [
+     {
+      "id": "83029",
+      "title": "Volet 01",
+      "status": "complete",
+      "contractPeriod": {
+       "startDate": "2021-01-15T00:00:00-05:00",
+       "endDate": "2021-07-31T00:00:00-04:00"
+      }
+     },
+     {
+      "id": "83030",
+      "title": "Volet 02",
+      "status": "complete",
+      "contractPeriod": {
+       "startDate": "2021-01-15T00:00:00-05:00",
+       "endDate": "2021-07-31T00:00:00-04:00"
+      }
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-1142441774",
+     "value": 5681.66,
+     "valueUnit": "1",
+     "relatedLots": [
+      "83030"
+     ]
+    },
+    {
+     "id": "FO-1145774536",
+     "value": 5509.56,
+     "valueUnit": "1",
+     "relatedLots": [
+      "83030"
+     ]
+    },
+    {
+     "id": "FO-1142441774",
+     "value": 17999.21,
+     "valueUnit": "1",
+     "relatedLots": [
+      "83029"
+     ]
+    }
+   ],
+   "awards": [
+    {
+     "id": "492591",
+     "status": "active",
+     "date": "2021-01-15T00:00:00-05:00",
+     "value": {
+      "amount": 5509.56,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "name": "Gestion Horticole Normand Francoeur inc.",
+       "id": "FO-1145774536"
+      }
+     ]
+    },
+    {
+     "id": "492593",
+     "status": "active",
+     "date": "2021-01-15T00:00:00-05:00",
+     "value": {
+      "amount": 17999.21,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "name": "Les jardins W.G. Charlebois inc.",
+       "id": "FO-1142441774"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "492591",
+     "awardID": "492591",
+     "status": "terminated",
+     "period": {
+      "endDate": "2021-07-31T00:00:00-04:00"
+     },
+     "value": {
+      "amount": 5500.03,
+      "currency": "CAD"
+     },
+     "dateSigned": "2021-01-15T00:00:00-05:00"
+    },
+    {
+     "id": "492593",
+     "awardID": "492593",
+     "status": "terminated",
+     "period": {
+      "endDate": "2021-07-31T00:00:00-04:00"
+     },
+     "value": {
+      "amount": 17999.21,
+      "currency": "CAD"
+     },
+     "dateSigned": "2021-01-15T00:00:00-05:00"
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20176223",
+   "id": "20261215145647",
+   "date": "2026-10-28T14:14:17-04:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Santé Québec Mauricie-et-Centre-du-Québec – Universitaire",
+     "id": "OP-81477",
+     "address": {
+      "streetAddress": "400, rue St-Georges,",
+      "locality": "Drummondville",
+      "region": "QC",
+      "postalCode": "J2C4H4",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Santé Québec Mauricie-et-Centre-du-Québec – Universitaire",
+    "id": "OP-81477"
+   },
+   "tender": {
+    "id": "2027-1085A01 (4008810)",
+    "title": "Appareil de vitrectomie",
+    "status": "active",
+    "procuringEntity": {
+     "name": "Santé Québec Mauricie-et-Centre-du-Québec – Universitaire",
+     "id": "OP-81477"
+    },
+    "items": [
+     {
+      "id": "G21",
+      "description": "G21 - Fourniture et équipement médicaux et produits pharmaceutiques",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "42295114",
+       "description": "Équipements de phacoémulsifiations ou d'extraction pour chirurgie ophtalmique et accessoires"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "UNSPSC",
+        "id": "42295160",
+        "description": "Accessoires de matériel de phacoémulsification ou d'extrusion ou de vitrectomie"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "42296805",
+        "description": "Instruments de chirurgie ophtalmique"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "goods",
+    "additionalProcurementCategories": [
+     "Approvisionnement (biens)"
+    ],
+    "tenderPeriod": {
+     "startDate": "2026-10-28T14:14:17-04:00",
+     "endDate": "2027-01-14T14:00:00-05:00",
+     "durationInDay": 78
+    },
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=5cfd4265-3146-44ca-ac4a-7b2725a97e20"
+     }
+    ]
+   },
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20105364",
+   "id": "20261217063042",
+   "date": "2025-11-13T10:14:40-05:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Centre de services scolaire des Patriotes",
+     "id": "OP-36222",
+     "address": {
+      "streetAddress": "1740, rue Roberval,",
+      "locality": "Saint-Bruno-de-Montarville",
+      "region": "QC",
+      "postalCode": "J3V3R3",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    },
+    {
+     "name": "Les constructions J Brillant inc.",
+     "id": "FO-1173423162",
+     "address": {
+      "streetAddress": "875 rue alain,",
+      "locality": "Saint-Lin-Laurentides",
+      "region": "QC",
+      "postalCode": "J5M2L1",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1173423162"
+     }
+    },
+    {
+     "name": "Romcobat Batiments Inc",
+     "id": "FO-1175170183",
+     "address": {
+      "streetAddress": "2221 rue Guenette,",
+      "locality": "Montréal",
+      "region": "QC",
+      "postalCode": "H4R2E9",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1175170183"
+     }
+    },
+    {
+     "name": "CONSTRUCTION LABRIE",
+     "id": "FO-1165053712",
+     "address": {
+      "streetAddress": "2750 rue Jensens,",
+      "locality": "Longueuil",
+      "region": "QC",
+      "postalCode": "J3Y3W3",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1165053712"
+     }
+    },
+    {
+     "name": "ROLAND GRENIER CONSTRUCTION LIMITÉE",
+     "id": "FO-1142915231",
+     "address": {
+      "streetAddress": "9150 rue Claveau,",
+      "locality": "Montréal-Est",
+      "region": "QC",
+      "postalCode": "H1J1Z4",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1142915231"
+     }
+    },
+    {
+     "name": "Groupe DCR",
+     "id": "FO-1169139962",
+     "address": {
+      "streetAddress": "1490, Joliot-Curie, suite 101,",
+      "locality": "Boucherville",
+      "region": "QC",
+      "postalCode": "J4B7L9",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1169139962"
+     }
+    },
+    {
+     "name": "VITRERIE R.D. LTÉE",
+     "id": "FO-1143044528",
+     "address": {
+      "streetAddress": "6418 Transcanadienne,ville Saint Laurent",
+      "locality": "Montréal",
+      "region": "QC",
+      "postalCode": "H4T1X4",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1143044528"
+     }
+    },
+    {
+     "name": "CONSTRUCTION JBE INC.",
+     "id": "FO-1175167981",
+     "address": {
+      "streetAddress": "157, boul. Sir-Wilfrid-Laurier,",
+      "locality": "Saint-Basile-le-Grand",
+      "region": "QC",
+      "postalCode": "J3N1A9",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "supplier"
+     ],
+     "details": {
+      "neq": "1175167981"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Centre de services scolaire des Patriotes",
+    "id": "OP-36222"
+   },
+   "tender": {
+    "id": "INV-9852-113-GR",
+    "title": "Remplacement de portes extérieures et de vestibules | École Antoine-Girouard",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Centre de services scolaire des Patriotes",
+     "id": "OP-36222"
+    },
+    "items": [
+     {
+      "id": "C01",
+      "description": "C01 - Bâtiments",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "72152400",
+       "description": "Installation de portes et de fenêtres"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "UNSPSC",
+        "id": "72100000",
+        "description": "Services de construction, de réparation et d’entretien d’immeubles"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "72101500",
+        "description": "Services de maintenance et de réparation des bâtiments"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "works",
+    "additionalProcurementCategories": [
+     "Travaux de construction"
+    ],
+    "tenderPeriod": {
+     "startDate": "2025-11-13T10:14:40-05:00",
+     "endDate": "2025-12-16T11:00:00-05:00",
+     "durationInDay": 33
+    },
+    "numberOfTenderers": 7,
+    "tenderers": [
+     {
+      "id": "FO-1173423162",
+      "name": "Les constructions J Brillant inc."
+     },
+     {
+      "id": "FO-1175170183",
+      "name": "Romcobat Batiments Inc"
+     },
+     {
+      "id": "FO-1165053712",
+      "name": "CONSTRUCTION LABRIE"
+     },
+     {
+      "id": "FO-1142915231",
+      "name": "ROLAND GRENIER CONSTRUCTION LIMITÉE"
+     },
+     {
+      "id": "FO-1169139962",
+      "name": "Groupe DCR"
+     },
+     {
+      "id": "FO-1143044528",
+      "name": "VITRERIE R.D. LTÉE"
+     },
+     {
+      "id": "FO-1175167981",
+      "name": "CONSTRUCTION JBE INC."
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e2f3a2ea-2f50-4264-9c42-aafe543170ae"
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-1173423162",
+     "admissible": "1",
+     "conform": "1",
+     "value": 185700.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1175170183",
+     "admissible": "1",
+     "conform": "1",
+     "value": 196500.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1165053712",
+     "admissible": "1",
+     "conform": "1",
+     "value": 203737.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1142915231",
+     "admissible": "1",
+     "conform": "1",
+     "value": 285887.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1169139962",
+     "admissible": "1",
+     "conform": "1",
+     "value": 208210.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1143044528",
+     "admissible": "1",
+     "conform": "1",
+     "value": 180317.49,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1175167981",
+     "admissible": "1",
+     "conform": "1",
+     "value": 171458.0,
+     "valueUnit": "1"
+    }
+   ],
+   "awards": [
+    {
+     "id": "20115707",
+     "status": "active",
+     "date": "2026-01-20T00:00:00-05:00",
+     "value": {
+      "amount": 171458.0,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "name": "CONSTRUCTION JBE INC.",
+       "id": "FO-1175167981"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "20115707",
+     "awardID": "20115707",
+     "status": "active",
+     "period": {
+      "endDate": "2027-09-20T01:00:00-04:00"
+     },
+     "value": {
+      "amount": 177734.79,
+      "currency": "CAD"
+     },
+     "dateSigned": "2026-01-20T00:00:00-05:00",
+     "amendments": [
+      {
+       "id": "20023837",
+       "rationale": "ODC #2: DDC-E-01 Ajout d'un contact de porte à la porte au toit, DDC-A-02 Ajout de quincaillerie et ouverture exploratoire trace d'eau.",
+       "date": "2026-10-14T00:00:00-04:00"
+      },
+      {
+       "id": "20020866",
+       "rationale": "ODC # 01: Modification de la modulation du mur rideau et serrure de toit, ajout d'une imposte vitrée et meneau central des portes (+2.30%)",
+       "date": "2026-06-11T00:00:00-04:00"
+      }
+     ]
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-20183189",
+   "id": "20261216161922",
+   "date": "2026-11-13T08:45:38-05:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ville de Roberval",
+     "id": "OP-81773",
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "1"
+     }
+    },
+    {
+     "name": "CONCIERGERIE N. TREMBLAY",
+     "id": "FO-2280456999",
+     "address": {
+      "streetAddress": "1177 rue Notre-Dame,",
+      "locality": "Saint-Félicien",
+      "region": "QC",
+      "postalCode": "G8K1Z7",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "2280456999"
+     }
+    },
+    {
+     "name": "Sylla Global Business INC.",
+     "id": "FO-1181197287",
+     "address": {
+      "streetAddress": "500 rue des lilas,403",
+      "locality": "Roberval",
+      "region": "QC",
+      "postalCode": "G8H2Z1",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1181197287"
+     }
+    },
+    {
+     "name": "Entretien et Services M.A.C. inc.",
+     "id": "FO-1179412805",
+     "address": {
+      "streetAddress": "164 7eme rue ,",
+      "locality": "Montmagny",
+      "region": "QC",
+      "postalCode": "G5V3H6",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1179412805"
+     }
+    },
+    {
+     "name": "MAINTENANCE EURÉKA LTÉE",
+     "id": "FO-1142075036",
+     "address": {
+      "streetAddress": "754 rue Notre-Dame Est Bureau 203,",
+      "locality": "Thetford Mines",
+      "region": "QC",
+      "postalCode": "G6G2S7",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "neq": "1142075036"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Ville de Roberval",
+    "id": "OP-81773"
+   },
+   "tender": {
+    "id": "APP2026-028",
+    "title": "Services d'entretien ménager - Bibliothèque (2027)",
+    "status": "active",
+    "procuringEntity": {
+     "name": "Ville de Roberval",
+     "id": "OP-81773"
+    },
+    "items": [
+     {
+      "id": "S9",
+      "description": "S9 - Entretien, réparation, modification, réfection et installation de biens et d’équipement",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "76110000",
+       "description": "Nettoyage et entretien"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "UNSPSC",
+        "id": "72101507",
+        "description": "Entretien des bâtiments"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "72101508",
+        "description": "Lavage du plancher"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "76111500",
+        "description": "Nettoyage et entretien de bureaux et de bâtiments divers"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "76111501",
+        "description": "Nettoyage d’édifices"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "76111504",
+        "description": "Nettoyage de vitres ou de stores"
+       },
+       {
+        "scheme": "UNSPSC",
+        "id": "76111600",
+        "description": "Nettoyage de composants de bâtiment"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2026-11-13T08:45:38-05:00",
+     "endDate": "2026-12-15T11:00:00-05:00",
+     "durationInDay": 32
+    },
+    "numberOfTenderers": 4,
+    "tenderers": [
+     {
+      "id": "FO-2280456999",
+      "name": "CONCIERGERIE N. TREMBLAY"
+     },
+     {
+      "id": "FO-1181197287",
+      "name": "Sylla Global Business INC."
+     },
+     {
+      "id": "FO-1179412805",
+      "name": "Entretien et Services M.A.C. inc."
+     },
+     {
+      "id": "FO-1142075036",
+      "name": "MAINTENANCE EURÉKA LTÉE"
+     }
+    ],
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=e6570277-b452-4829-87bb-fa4b7a14d1bc"
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-2280456999",
+     "value": 51575.48,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1181197287",
+     "value": 57300.89,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1179412805",
+     "value": 56153.79,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1142075036",
+     "value": 61971.52,
+     "valueUnit": "1"
+    }
+   ],
+   "language": "fr"
+  },
+  {
+   "ocid": "ocds-ec9k95-1124561",
+   "id": "20261217184850",
+   "date": "2017-12-22T14:23:32-05:00",
+   "tag": [
+    "tenderUpdate"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Centre d'acquisitions gouvernementales",
+     "id": "OP-2189",
+     "address": {
+      "streetAddress": "880, chemin Sainte-Foy, entrée principale,",
+      "locality": "Québec",
+      "region": "QC",
+      "postalCode": "G1S2L2",
+      "countryName": "CAN"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "municipal": "0"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Centre d'acquisitions gouvernementales",
+    "id": "OP-2189"
+   },
+   "tender": {
+    "id": "2017-6907-60-01",
+    "title": "Acquisition d'une solution unique de système d’information de laboratoire",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Centre d'acquisitions gouvernementales",
+     "id": "OP-2189"
+    },
+    "items": [
+     {
+      "id": "G8",
+      "description": "G8 - Matériel informatique et logiciel",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "43232300",
+       "description": "Logiciel de requête et de gestion des données"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "UNSPSC",
+        "id": "43232304",
+        "description": "Logiciel système de gestion de base de données"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d’appel d’offres",
+    "mainProcurementCategory": "goods",
+    "additionalProcurementCategories": [
+     "Approvisionnement (biens)"
+    ],
+    "tenderPeriod": {
+     "startDate": "2017-12-22T14:23:32-05:00",
+     "endDate": "2018-05-17T14:00:00-04:00",
+     "durationInDay": 145
+    },
+    "documents": [
+     {
+      "url": "https://seao.gouv.qc.ca/avis-resultat-recherche/consulter?ItemId=1150deeb-c924-4827-bc8e-7ce2d54e005a"
+     }
+    ]
+   },
+   "language": "fr",
+   "relatedProcesses": [
+    {
+     "id": "978893",
+     "relationship": [
+      "prior"
+     ],
+     "title": "Demande d'information Optilab - Solution unique de systèmes information de laboratoire",
+     "scheme": "preProcurement",
+     "identifier": "978893-2017-907-00"
+    }
+   ]
+  }
+ ]
+}

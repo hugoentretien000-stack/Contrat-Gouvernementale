@@ -1,0 +1,71 @@
+# Tout le système. Fonctionne sur n'importe quelle machine avec Docker.
+#   Local :       npm run demarrer
+#   Production :  docker compose --profile production up -d --build
+name: hugo-contrats-publics
+
+x-application: &application
+  build: .
+  image: hugo-contrats-publics
+  restart: unless-stopped
+  env_file: .env
+  environment:
+    DATABASE_URL: postgres://hugo:${POSTGRES_PASSWORD:?Lance d'abord npm run configurer}@db:5432/hugo
+  depends_on:
+    db:
+      condition: service_healthy
+  volumes:
+    - donnees:/app/donnees
+  logging: &journaux
+    driver: json-file
+    options: { max-size: 10m, max-file: '5' }
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hugo
+      POSTGRES_DB: hugo
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Lance d'abord npm run configurer}
+    volumes:
+      - base:/var/lib/postgresql/data
+    healthcheck:
+      test: pg_isready -h 127.0.0.1 -U hugo -d hugo
+      interval: 3s
+      timeout: 3s
+      retries: 40
+    logging: *journaux
+
+  web:
+    <<: *application
+    command: npm run start
+    ports:
+      - '127.0.0.1:${PORT_LOCAL:-3000}:3000'
+    healthcheck:
+      test: wget -qO- http://127.0.0.1:3000/api/sante || exit 1
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  travailleur:
+    <<: *application
+    command: npm run travailleur
+
+  https:
+    image: caddy:2-alpine
+    profiles: [production]
+    restart: unless-stopped
+    environment:
+      DOMAINE: ${DOMAINE:-localhost}
+    ports: ['80:80', '443:443']
+    volumes:
+      - ./deploiement/Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificats:/data
+    depends_on: [web]
+    logging: *journaux
+
+volumes:
+  base:
+  donnees:
+  certificats:

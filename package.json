@@ -1,0 +1,52 @@
+{
+  "name": "hugo-contrats-publics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "travailleur": "tsx src/travailleur/index.ts",
+    "test": "vitest run",
+    "types": "tsc --noEmit",
+    "demarrer": "node scripts/demarrer.mjs",
+    "configurer": "node scripts/configurer.mjs",
+    "verifier": "node scripts/verifier.mjs",
+    "exporter-tout": "tsx scripts/exporter-tout.ts",
+    "importer-tout": "node scripts/importer-tout.mjs",
+    "compte": "tsx scripts/compte.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.1",
+    "csv-parse": "^7.0.3",
+    "luxon": "^3.7.2",
+    "next": "^16.5.3",
+    "nodemailer": "^11.1.0",
+    "pg": "^8.23.1",
+    "pg-boss": "^12.43.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "yazl": "^3.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/smtp-server": "^3.5.13",
+    "@types/yauzl": "^3.4.0",
+    "@types/yazl": "^3.3.1",
+    "smtp-server": "^3.23.1",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "yauzl": "^3.4.0"
+  }
+}

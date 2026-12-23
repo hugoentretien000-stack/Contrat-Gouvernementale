@@ -1,0 +1,4169 @@
+{
+"source": "Données ouvertes du SEAO (CC-BY 4.0), avis réels",
+"note": "Étiquettes posées par lecture des titres, à faire valider par Hugo. « temoin » : avis d'avant mai 2023, lus seulement après le réglage des règles.",
+"avis": [
+{
+"id": "ocds-ec9k95-1045399",
+"titre": "Lot 4.13 - Système de lavage de vitre",
+"codes": [
+"72000000",
+"C01"
+],
+"nature": "travaux",
+"organisme": "Société d'habitation et de développement de Montréal",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1066611",
+"titre": "Lavage de vitres - Divers édifices",
+"lots": [
+"Item 5 - Secteur Buckingham",
+"Item 6 - Usines filtration - épuration",
+"Item 4 - Secteur Gatineau",
+"Item 2 - Secteur Hull",
+"Item 1 - Secteur Aylmer",
+"Item 3 - Maison du citoyen"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Gatineau",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1071275",
+"titre": "Travaux de nettoyage et d'entretien général de fenêtres extérieures",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Université du Québec à Montréal",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1080029",
+"titre": "LAVAGE DE VITRES - CISSS DE LAVAL",
+"lots": [
+"Lot 06 - CH Fernand Larocque - CH La Pinière",
+"Lot 05 - Centre de protection de l'enfance jeunes",
+"Lot 08 - CH Ste-Dorothée - CLSC Ruisseau Papineau",
+"Lot 10 - Résidence Louise-Vachon",
+"Lot 02 - Centre de services ambulatoire de Laval",
+"Lot 04 - Centre de réadaptation en déficience phys",
+"Lot 09 - CLSC Ste-Rose - CH Rose-de-Lima",
+"Lot 01 - Hôpital de la Cité-de-la-Santé",
+"Lot 03 - Hôpital Juif de réadaptation de Laval",
+"Lot 07 - CH Idola St-Jean - CLSC Boul.-des-Laurent"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1117409",
+"titre": "17-575 (SR) Services de lavage de vitres et autres travaux d’entretien en hauteur pour le Casino de Montréal et Lotim",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Loto-Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1148096",
+"titre": "Lavage extérieur de vitres",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Granby",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1149870",
+"titre": "Contrat d'entretien préventif et correctif sur 2 stations Vitrea et un CT -Scan Acquilion One",
+"codes": [
+"85160000",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de l'Estrie - Centre Hospitalier Universitaire de Sherbrooke - CHUS",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1174005",
+"titre": "Lot CIC-13.02 - Lignes de vie et potence de lavage de fenêtres pour le projet du Nouveau complexe hospitalier (NCH) sur le site de l'hôpital de l'Enfant-Jésus sis au 1401, 18e Rue à Québec.",
+"codes": [
+"72000000",
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Société québécoise des infrastructures",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1204328",
+"titre": "Entretien ménager - École hôtelière de la Montérégie",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire Marie-Victorin",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1213499",
+"titre": "Services d'entretien ménager - Champlain St-Lawrence",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Champlain Regional College",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1228693",
+"titre": "Nettoyage domestique de l'hôtel de ville (2019-2024)",
+"codes": [
+"76111500",
+"76000000",
+"76110000",
+"76111501"
+],
+"nature": "services",
+"organisme": "Ville de Sept-Îles",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1235402",
+"titre": "Remplacement de fenêtres (phase 2) et du système d'intercom, réfection de queslques locaux et mise aux normes du système électrique, à l'école Dubois",
+"codes": [
+"72102800",
+"C01"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire de la Rivière-du-Nord",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1235527",
+"titre": "Location et installation d'unités de climatisation de fenêtres",
+"lots": [
+"Lot 02",
+"Lot 03",
+"Lot 01"
+],
+"codes": [
+"73161517"
+],
+"nature": "services",
+"organisme": "CIUSSS du Nord-de-l'Île-de-Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1253231",
+"titre": "Entretien ménager 545, boul. Curé Labelle, Laval",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "SQI - Direction des contrats de construction, soutien à l’exploitation, services professionnels et modes alternatifs",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1253588",
+"titre": "Services de nettoyage des vitres et des fenêtres pour les secteurs Centre et Est",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1253637",
+"titre": "Services de nettoyage des vitres et des fenêtres pour les secteurs Nord, Ouest et Sud",
+"lots": [
+"Lot 01 Nord",
+"Lot 02 Ouest",
+"Lot 03 Sud"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1265477",
+"titre": "Lavage de vitres",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "HEC Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1268120",
+"titre": "Lavage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université du Québec à Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1273230",
+"titre": "Nettoyage des vitres divers bâtiments",
+"codes": [],
+"nature": null,
+"organisme": "Ville de Trois-Rivières",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1299543",
+"titre": "Nettoyage et lavage extérieur des vitres et cadres des murs rideaux de la Tour du Parc olympique",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1301939",
+"titre": "78190 - Réfection fenêtres et maçonnerie RG 511-Pavillon Roger Gaudry",
+"codes": [
+"81100000"
+],
+"nature": "services",
+"organisme": "Université de Montréal - Direction des immeubles",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1305404",
+"titre": "Service d'entretien ménager du Centre administratif",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Mille-Îles",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1310451",
+"titre": "Travaux de remplacement des fenêtres de l'édifice Jean-Antoine-Panet situé à l'Assemblée nationale",
+"codes": [
+"72000000",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Assemblée nationale-Direction des ressources financières, de l'approvisionnement et de la vérification",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1316298",
+"titre": "SERVICE DE NETTOYAGE DE VITRES ET DES FENETRES",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-ouest-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1339200",
+"titre": "Lavage des vitres des bâtiments municipaux situés sur le territoire de l'agglomération de Longueuiil",
+"lots": [
+"Contrat 2",
+"Contrat 1"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Longueuil",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1341654",
+"titre": "Remplacement des fenêtres, phase 2",
+"codes": [
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Commission scolaire New Frontiers",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1350068",
+"titre": "Réfection de toiture, des entrées #1, 3, 4 et du bloc sanitaire (aile B) et remplacement de fenêtres",
+"codes": [
+"72102800"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire des Monts et Marées",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1351000",
+"titre": "Nettoyage des vitres et fenêtres des différents établissements du CISSS des Laurentides",
+"lots": [
+"Lot 03",
+"Lot 04",
+"Lot 07",
+"Lot 01",
+"Lot 06",
+"Lot 05",
+"Lot 08",
+"Lot 02"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Laurentides",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1359461",
+"titre": "Contrat de service de lavage de portes et fenêtres pour les établissements de la Commission scolaire des Trois-Lacs",
+"codes": [
+"76111504",
+"76110000",
+"76111500"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Trois-Lacs",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1359812",
+"titre": "École Alternative de l'Énergie - Remplacement des fenêtres (phase 1), remplacement des plafonds, luminaires, portes intérieures et isolation au toit",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire de l'Énergie",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1389698",
+"titre": "PAVILLON RHÉAUME (3000) CÉGEP DE L’ABITIBI-TÉMISCAMINGUE RÉFECTION DES FENÊTRES",
+"codes": [
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Cégep Abitibi-Témiscamingue",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1392943",
+"titre": "Honoraires professionnels - Réfection des fenêtres de la Résidence Louise Vachon",
+"codes": [
+"81200000",
+"S3"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Laval",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1408377",
+"titre": "Nettoyage extérieurs des vitres du siège social situé au 1125 Grande Allée ouest à Québec",
+"codes": [
+"76000000",
+"S9"
+],
+"nature": "services",
+"organisme": "Régie de l'assurance maladie du Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1419943",
+"titre": "Contrat pour le lavage de vitres des différents bâtiments de la Ville du 1 janvier 2021 au 31 décembre 2021, avec quatre (4) options de renouvellement",
+"codes": [
+"76111504",
+"76111500",
+"76111501"
+],
+"nature": "services",
+"organisme": "Ville de Dollard-des-Ormeaux",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1426861",
+"titre": "Remplacement de vitres cassées à la bibliothèque municipale - Édifice Francine-Ruest-Jutras",
+"codes": [
+"30170000",
+"G6"
+],
+"nature": "biens",
+"organisme": "Ville de Drummondville",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1428030",
+"titre": "Entretien ménager – Divers immeubles (4) à Rimouski (Québec)",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "SQI-Direction immobilière du Bas-Saint-Laurent et de la Gaspésie-Îles-de-la-Madeleine",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1437526",
+"titre": "JFK-REMPLACEMENT DES FENÊTRES, DES BLOCS DE VERRE",
+"codes": [
+"81200000"
+],
+"nature": "services",
+"organisme": "Commission Scolaire English-Montreal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1441764",
+"titre": "Remplacement de la finition extérieure et des fenêtres et mise à niveau des cloisons fixes en béton Phase 3 - École des Berges B-048",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaires de la Capitale",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1447694",
+"titre": "55546_Lot 1 -Fourniture et Installation des Fenêtres et Mur-rideau_555- Pavillon Marie-Victorin",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Université de Montréal - Direction des immeubles",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1452579",
+"titre": "Réfection des murs, portes et fenêtres - Étincelle",
+"codes": [
+"72000000",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire des Appalaches",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1454415",
+"titre": "Lot 113 - Murs rideaux, vitrage et miroirs - Maisons des aînés et maisons alternatives - Adresse à venir à Lévis",
+"codes": [
+"72000000",
+"72100000"
+],
+"nature": "travaux",
+"organisme": "SQI - Direction des contrats de construction, soutien à l’exploitation, services professionnels et modes alternatifs",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1457831",
+"titre": "Rénovation de la finition extérieure et remplacement des fenêtres",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire de la Vallée-des-Tisserands",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1461563",
+"titre": "Service de lavage de vitres dans différents bâtiments de la Ville de Laval",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1463785",
+"titre": "Nettoyage des vitres de divers bâtiments situés sur le territoire de la ville de Trois-Rivières",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Trois-Rivières",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1464710",
+"titre": "Lavage des vitres",
+"lots": [
+"Lot 03",
+"Lot 08",
+"Lot 01",
+"Lot 07",
+"Lot 04",
+"Lot 05",
+"Lot 06",
+"Lot 02"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1469510",
+"titre": "Lavage des vitres, parements et pare-soleils extérieurs au siège social de la SAAQ",
+"codes": [
+"76111500",
+"S9"
+],
+"nature": "services",
+"organisme": "Société de l'assurance automobile du Québec",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1470881",
+"titre": "Services d’entretien ménager – Cliniques désignées d’évaluation, Cliniques désignées de dépistage et Cliniques de vaccination COVID-19",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "CISSS Montérégie-Ouest",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1476030",
+"titre": "Lavage des vitres extérieures",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Université Concordia",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1477487",
+"titre": "CISSS Côte-Nord - Remplacement de fenêtres phase 2 - Hôpital Le Royer",
+"codes": [
+"72000000",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "CISSS de la Côte-Nord",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1480172",
+"titre": "Services de nettoyage haute pression des bâtiments et autres structures",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Shawinigan",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1483716",
+"titre": "Travaux d'entretien ménager Centre Pontiac à Fort-Coulonge",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Hauts-Bois-de-l'Outaouais",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1487813",
+"titre": "REMPLACEMENT DES VITRAGES -PAVILLON ROSAIRE-VOYER-CH",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Centre Intégré de Santé et de Services Sociaux de l'Outaouais",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1492844",
+"titre": "Service de lavage de vitres",
+"lots": [
+"Lot 01",
+"Lot 02",
+"Lot 04",
+"Lot 03"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Outaouais",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1498334",
+"titre": "Lot P2-08.507 – Vitrages – Phase 2 - Soins critiques - CHU de Québec-Université Laval - Nouveau complexe hospitalier sur le site de l’Hôpital de l’Enfant-Jésus",
+"codes": [
+"72000000",
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Société québécoise des infrastructures",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1502082",
+"titre": "Nettoyage et lavage intérieur et extérieur des vitres au Parc olympique",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1508166",
+"titre": "Entretien ménager et désinfection - École Du Sacré-Coeur",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire au Coeur-des-Vallées",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1524752",
+"titre": "Nettoyage et lavage extérieur des vitres et cadres des murs rideaux de la Tour du Parc olympique",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1526792",
+"titre": "Nettoyage des vitres extérieures des bâtiments de la Ville de Lévis",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Lévis",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1531324",
+"titre": "Lavage de fenêtres Secteur B",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Commission Scolaire Riverside",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1531356",
+"titre": "Lavage de fenêtres Secteur A",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Commission Scolaire Riverside",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1531386",
+"titre": "Lot P2-11.508 - Systèmes de lavage de vitres - Phase 2 – Soins critiques CHU de Québec-Université Laval Nouveau complexe hospitalier sur le site de l’Hôpital de l’Enfant-Jésus",
+"codes": [
+"72000000",
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Société québécoise des infrastructures",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1540394",
+"titre": "St-Léon – Réfection des fenêtres et des revêtements extérieurs (Phase 2) et réfection des finis intérieurs (Phase 1)",
+"codes": [
+"72102801"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire des Monts et Marées",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1546502",
+"titre": "Réfection de l'enveloppe et remplacement de fenêtres - 850, boulevard Vanier, Laval (Québec) H7C 2M7",
+"codes": [
+"72100000",
+"72000000",
+"72101600",
+"72102000",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "SQI-Direction immobilière de Laval, des Laurentides et de Lanaudière",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1552574",
+"titre": "Entretien ménager - Clinique de vaccination Drummondville",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de la Mauricie-et-du-Centre-du-Québec (CIUSSS MCQ)",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1554525",
+"titre": "Lot 500 - Système de lavage de vitres - Agrandissement et réaménagement au 3001, 12e Avenue Nord, Sherbrooke (Québec) J1H 5N4",
+"codes": [
+"72000000",
+"72100000",
+"72131600"
+],
+"nature": "travaux",
+"organisme": "Société québécoise des infrastructures",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1567507",
+"titre": "Nettoyage des fenêtres de l'UQAC, campus Chicoutimi",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Université du Québec à Chicoutimi",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1567807",
+"titre": "Lavage des vitres - Divers édifices",
+"lots": [
+"Section B - Lavage de vitres - Environnment",
+"Section A - Lavage de vitres - Travaux publics"
+],
+"codes": [
+"76111504",
+"S14"
+],
+"nature": "services",
+"organisme": "Ville de Gatineau",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1570601",
+"titre": "Services de lavage des vitres - CISSSMO",
+"lots": [
+"Lot 04",
+"Lot 05",
+"Lot 03",
+"Lot 01",
+"Lot 02",
+"Lot 06",
+"Lot 07"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "CISSS Montérégie-Ouest",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1572300",
+"titre": "Services de nettoyage de fenêtres de 7 bâtiments de la Ville de Montréal situés sur le territoire de l’arrondissement de Ville-Marie",
+"codes": [
+"76110000",
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement de Ville-Marie",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1577915",
+"titre": "Entretien ménager du Centre des loisirs",
+"codes": [],
+"nature": "services",
+"organisme": "Ville de Beloeil",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1578518",
+"titre": "Petits projets divers de relocalisation - Relocalisation temporaire de la conciergerie (VCH-2421-6)",
+"codes": [
+"72000000",
+"C01"
+],
+"nature": "travaux",
+"organisme": "Université Laval",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1582000",
+"titre": "Entretien, installation et réparation de portes et fenêtres",
+"codes": [
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Université du Québec à Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1583379",
+"titre": "Lavage de vitres sur divers bâtiments pour les années 2022 à 2026",
+"lots": [
+"Sainte-Monique - Saint-Augustin",
+"Saint-Benoît - Saint-Canut",
+"Sainte-Scholastique",
+"Saint-Janvier - Domaine-Vert Nord"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Mirabel",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1584587",
+"titre": "Service de lavage de vitres extérieures",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université du Québec à Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1588322",
+"titre": "Services de nettoyage des vitres et des fenêtres pour les secteurs Centre et Est",
+"lots": [
+"Lot 01",
+"Lot 02"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1588365",
+"titre": "Services de nettoyage des vitres et des fenêtres pour les secteurs Nord, Sud et Ouest",
+"lots": [
+"Lot 03",
+"Lot 01",
+"Lot 02"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1590217",
+"titre": "Entretien ménager du bâtiment Édouard-Moreau",
+"codes": [
+"76111500"
+],
+"nature": "services",
+"organisme": "Ville de Sherbrooke",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1594956",
+"titre": "Entretien et évolution des infrastructures technologiques",
+"lots": [
+"Con. spé. en SharePoint, niv. intermé.",
+"Con. spé. en gest. stock. et sauv., niv. intermé.",
+"Con. spé. en serveurs Windows, niv. intermé.",
+"Con. spé. en Virtualisation, niv. intermé.",
+"Con. spé. en CTI, niv. intermé.",
+"Con. en serveur spécialisé., niv. intermé.",
+"Con. en automatisation, niv. intermé."
+],
+"codes": [
+"80101621"
+],
+"nature": "services",
+"organisme": "Régie de l'assurance maladie du Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1597304",
+"titre": "Acquisition de la mise a jour de Windows10 et mise a jour FV12000 Computers avec les accessoires pour Centre de Recherche Hôpital Douglas.",
+"codes": [
+"43211500",
+"G8"
+],
+"nature": "biens",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de l'Ouest-de-l'Île-de-Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1604106",
+"titre": "SERV NETTOYAGE DES CLIMATISEURS DE FENETRES",
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Nord-de-l'Île-de-Montréal – Universitaire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1606983",
+"titre": "Entretien ménager au Centre Sportif Olive Urquhart",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Pointe-Claire",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1608664",
+"titre": "Services de nettoyage de vitres, intérieurs et extérieurs (HND)",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1609753",
+"titre": "Services entretien ménager CISSSMO 2022-2025",
+"lots": [
+"Lot 01",
+"Lot 02",
+"Lot 03",
+"Lot 04"
+],
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "CISSS Montérégie-Ouest",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1612289",
+"titre": "Habillage de fenêtres des maisons des ainés",
+"codes": [
+"52131702",
+"G17"
+],
+"nature": "biens",
+"organisme": "CISSS de Chaudière-Appalaches",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1613288",
+"titre": "Nettoyage de vitres extérieures et intérieures",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Université de Sherbrooke -Service des ressources financières- Section de l'approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1614144",
+"titre": "Entretien du fenestrage et lavage de vitre",
+"lots": [
+"Lot 01",
+"Lot 02",
+"Lot 05",
+"Lot 06",
+"Lot 07",
+"Lot 03",
+"Lot 04",
+"Lot 08"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de la Montérégie-Est",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1628708",
+"titre": "LAVAGE DE VITRES (LAVAGE DE VITRES OMAX)",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de la Mauricie-et-du-Centre-du-Québec (CIUSSS MCQ)",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1629806",
+"titre": "SERVICE LAVAGE VITRES EXTÉRIEURES",
+"lots": [
+"Lot 1 ET Lot 2 (année 2022)",
+"Lot 1 et Lot 2 (année 2024)",
+"Année d'option 2025 (lot 3 et Lot 4)",
+"Lot 3 et lot 4 (année 2023)"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Lanaudière",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1634312",
+"titre": "Service de lavage de vitres et fenêtres",
+"lots": [
+"Lot 02",
+"Lot 03",
+"Lot 04",
+"Lot 01"
+],
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de l’Est-de-l’Île-de-Montréal (CIUSSS)",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1634448",
+"titre": "Lavage des fenêtres",
+"lots": [
+"Lot 3",
+"Lot 9",
+"Lot 1",
+"Lot 2",
+"Lot 7",
+"Lot 4",
+"Lot 5",
+"Lot 8",
+"Lot 6"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Chaudière-Appalaches",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1640504",
+"titre": "Remplacement des fenêtres - École Notre-Dame-de-Lourdes",
+"codes": [
+"72000000",
+"71161413",
+"72100000",
+"72101500"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire Marguerite-Bourgeoys",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1644960",
+"titre": "130 018 760 - Services d'entretien ménager - École Louis-Hyppolyte-Lafontaine",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal / BDA",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1645765",
+"titre": "Fourniture et installation de deux (2) cabines vitrées autoportante",
+"codes": [
+"30201603",
+"G17"
+],
+"nature": "biens",
+"organisme": "Institut de tourisme et d'hôtellerie du Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1652286",
+"titre": "Services d'entretien ménager 2022-2023 pour l'école Notre-Dame-des-Érables",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Sommets",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1653793",
+"titre": "Contrat pour le lavage de vitres des différents bâtiments de la ville, du 1er janvier 2023 au 31 décembre 2023, avec quatre (4) options de renouvellement",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Dollard-des-Ormeaux",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1654752",
+"titre": "Remplacement des fenêtres et des revêtements extérieurs-Édifice municipal Saint-Malachie",
+"codes": [
+"72101607",
+"C01"
+],
+"nature": "travaux",
+"organisme": "Municipalité de Saint-Malachie",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1655764",
+"titre": "Remplacement partiel de fenêtres (C.H. Armand-Lavergne)",
+"codes": [
+"72000000",
+"C01"
+],
+"nature": "travaux",
+"organisme": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1659265",
+"titre": "Lavage des vitres",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Cégep de Valleyfield",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1662319",
+"titre": "NETTOYAGE DE LA FENESTRATION",
+"codes": [],
+"nature": "services",
+"organisme": "Ville de Saguenay",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1670802",
+"titre": "Entretien ménager",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Cégep de l'Outaouais",
+"attendu": "menager",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1670961",
+"titre": "Acquisition de fenêtres, pièces de rétroviseur, de portes et de mécanismes",
+"codes": [],
+"nature": "biens",
+"organisme": "Société de transport de Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1675421",
+"titre": "Achat de produits d'entretien sanitaire",
+"lots": [
+"Lot 21 - Verres à boisson",
+"Lot 08 - Feuilles de papier hygiénique",
+"Lot 16 - Contenants - eau de javel 12%",
+"Lot 19 - Pieds carrés - essuie-tout",
+"Lot 02 - Paquets d'essuie-mains 250 feuilles",
+"Lot 07 - Pieds de papier hygiénique",
+"Lot 04 - Feuilles d'essuie-mains",
+"Lot 10 - Caisses de 500 sacs de serviettes hyg.",
+"Lot 11 - Nettoyants dégraissant",
+"Lot 12 - Nettoyeurs de vitres",
+"Lot 22 - Coupes à vin",
+"Lot 20 - Rouleaux de nappes de tables",
+"Lot 15 - Grilles d'urinoir",
+"Lot 06 - Linges de tables",
+"Lot 23 - Verres à café",
+"Lot 18 - Rouleaux de chiffons d'atelier",
+"Lot 17 - Contenants - nettoyeurs à mains",
+"Lot 01 - Pièces d'essuie-mains de 8 po",
+"Lot 03 - Paquets d'essuie-mains 200 feuilles",
+"Lot 09 - Sac à déchets",
+"Lot 14 - Nettoyeurs à porcelaine",
+"Lot 05 - Caisses d'essuie0tout",
+"Lot 13 - Nettoyeurs liquide tout usage"
+],
+"codes": [
+"47120000"
+],
+"nature": "biens",
+"organisme": "Ville de Rimouski",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1680919",
+"titre": "Demande ponctuelle pour travaux - ENTRETIEN VITRE",
+"codes": [
+"30170000"
+],
+"nature": "biens",
+"organisme": "Santé Québec Laval",
+"attendu": "ambigu",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1681744",
+"titre": "Services de remplacement vitres et réparations mineures d'abribus - Couronne Sud",
+"codes": [],
+"nature": "services",
+"organisme": "Réseau de Transport Métropolitain (EXO)",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1684705",
+"titre": "Entretien sanitaire - NÉSSZ",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Trois-Lacs",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1685445",
+"titre": "Contrat de service de lavage de portes et de fenêtres pour les établissements du Centre de services scolaire des Trois-Lacs",
+"codes": [
+"76111504",
+"76110000",
+"76111500"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Trois-Lacs",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1689346",
+"titre": "Lavage des vitres IUSMQ et PAV",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de la Capitale-Nationale 1",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1690756",
+"titre": "SERVICE DE NETTOYAGE DE VITRES ET DES FENÊTRES",
+"lots": [
+"Lot 01",
+"Lot 03",
+"Lot 02"
+],
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1691151",
+"titre": "BEAULIEU - lavage a pression piscine POUR BAT:9999",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Ville de Montréal",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1694004",
+"titre": "REMPLACEMENT DES PORTES ET FENÊTRES ET TRAVAUX DE GÉNIE CIVIL AUX HABITATIONS D’AUTEUIL",
+"codes": [
+"72100000",
+"C01"
+],
+"nature": "travaux",
+"organisme": "OMH de Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1695271",
+"titre": "Fourniture de services d'entretien ménager à la bibliothèque L'Octogone de l'arrondissement LaSalle",
+"codes": [
+"76111500",
+"76111501",
+"76111504",
+"76111505",
+"76111604"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de l'approvisionnement",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1696055",
+"titre": "Rénovation de la maçonnerie et fenêtres du bâtiment du 3558 rue St-Patrick",
+"codes": [
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Ville de Montréal - Service de la Gestion et de la Planification des Immeubles",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1696821",
+"titre": "Lavage fenêtres extérieures du Château",
+"codes": [],
+"nature": "services",
+"organisme": "MRC du Haut-Saint-Laurent",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1700551",
+"titre": "Lot 616 – Système de lavage de vitres - Hôpital Pierre-Le Gardeur-Unités de soins-Terrebonne-Agrandissement et réaménagement au 911, montée des Pionniers, Terrebonne (Québec) J6V 2H2",
+"codes": [
+"72000000",
+"30222400",
+"72100000",
+"72131600"
+],
+"nature": "travaux",
+"organisme": "SQI - Direction des contrats de construction, soutien à l’exploitation, services professionnels et modes alternatifs",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1700889",
+"titre": "Service de lavage des vitres extérieures et intérieures non accessibles",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1702129",
+"titre": "Service de nettoyage de vitres extérieures et en hauteur",
+"lots": [
+"Lot 08- Nettoyage en hauteur (gymnase)",
+"Lot 03 - Nettoyage de vitres extérieures",
+"Lot 06- Nettoyage en hauteur (gymnase)",
+"Lot 04- Nettoyage en hauteur (gymnase)",
+"Lot 02 - Nettoyage en hauteur (gymnase)",
+"Lot 10- Nettoyage en hauteur (gymnase)",
+"Lot 05 - Nettoyage de vitres extérieures",
+"Lot 07 - Nettoyage de vitres extérieures",
+"Lot 01 - Nettoyage de vitres extérieures",
+"Lot 09 - Nettoyage de vitres extérieures"
+],
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de la Beauce-Etchemin",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1705242",
+"titre": "Lavage des vitres du CISSSMC",
+"lots": [
+"Lot 1- RLS Champlain Charles Lemoyne (CCLM)",
+"Lot 2- RLS Haut-Richelieu Rouville (HRR)"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de la Montérégie-Centre (CISSS de la Montérégie-Centre)",
+"attendu": "vitres",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-1710144",
+"titre": "SERVICE DE NETTOYAGE EXTERIEUR DES FENETRES POUR LE CIUSSS ODIM",
+"lots": [
+"Lot 05",
+"Lot 01",
+"Lot 02",
+"Lot 03",
+"Lot 04"
+],
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de l'Ouest-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1712717",
+"titre": "Service d'entretien ménager 2023-2026 école Manikoutai et Centre A.W.Gagné",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire du Fer",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1713625",
+"titre": "P00857 PCEM-ENM - 1170L - Remplacement stores et rideaux",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Lanaudière",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1717246",
+"titre": "Travaux de nettoyage haute pression",
+"codes": [],
+"nature": null,
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1718636",
+"titre": "Nettoyage extérieur Amphithéâtre",
+"codes": [],
+"nature": null,
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1721651",
+"titre": "Lavage de Vitres_CSEM",
+"codes": [
+"76110000",
+"S9"
+],
+"nature": "services",
+"organisme": "Commission Scolaire English-Montreal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1722408",
+"titre": "Fourniture de service en nettoyage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire De La Jonquière",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1723293",
+"titre": "Nettoyage des vitres extérieures et intérieures Campus principale et Campus de la santé",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Université de Sherbrooke -Service des ressources financières- Section de l'approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1724140",
+"titre": "Lavage de vitres et fenêtres",
+"lots": [
+"Lot 08 : RLS du Haut-St-Maurice",
+"Lot 07 : RLS Drummondville",
+"Lot 03 : RLS Vallée-de-la-Batiscan",
+"Lot 05 : RLS Maskinongé",
+"Lot 06 : RLS Arthabaska-Érable",
+"Lot 02 : RLS du Centre-de-la-Mauricie",
+"Lot 01 : RLS Trois-Rivières",
+"Lot 04 : RLS Bécancour-Nicolet-Yamaska"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de la Mauricie-et-du-Centre-du-Québec (CIUSSS MCQ)",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1725233",
+"titre": "Lavage de vitres extérieures",
+"codes": [
+"76111504",
+"S9"
+],
+"nature": "services",
+"organisme": "Université Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1728022",
+"titre": "Lavage des vitres de la bibliothèque",
+"codes": [],
+"nature": "services",
+"organisme": "Ville de Mont-Royal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1728443",
+"titre": "Vitrerie - Optimisation intégrée des espaces MRIF au 525, boulevard René-Lévesque Est, Québec (Québec) G1R 5X9",
+"codes": [
+"72100000",
+"72000000"
+],
+"nature": "travaux",
+"organisme": "SQI - Direction des contrats de construction, soutien à l’exploitation, services professionnels et modes alternatifs",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1732690",
+"titre": "Service d'entretien ménager et de lavage des fenêtres",
+"codes": [
+"91111601",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Maniwaki",
+"attendu": "menager_vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1733012",
+"titre": "Entretien ménager",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "SQI-Direction immobilière de l'Estrie et de la Montérégie",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1733930",
+"titre": "Service de nettoyage des fenêtres intérieures et extérieures",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1735426",
+"titre": "Lavage des vitres, des parements et des pares-soleil extérieurs au siège social de la Société de l’assurance automobile du Québec",
+"codes": [
+"76111500"
+],
+"nature": "services",
+"organisme": "Société de l'assurance automobile du Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1736370",
+"titre": "Service de lavage de vitres extérieures à execution sur demande",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Grandes Seigneuries",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1738511",
+"titre": "Services de Nettoyage du Stationnement Intérieur de l’Hôpital Notre-Dame",
+"codes": [
+"72102703",
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1739460",
+"titre": "Contrat de lavage des vitres des portes, des fenêtres et des murs-rideaux de huit immeubles de l'arrondissement de Rosemont pour les deux années 2023 à 2025.",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement ---- Rosemont ---- La Petite-Patrie",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1742607",
+"titre": "Production de plans scellés pour installation de systèmes de poids et pesées pour le nettoyage des vitres des pavillons AB, DS, PK, SB, SU et W.",
+"codes": [
+"81100000"
+],
+"nature": "services",
+"organisme": "Université du Québec à Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1743008",
+"titre": "Nettoyage des façades pour les édifices H et J",
+"codes": [
+"76111500",
+"76110000"
+],
+"nature": "services",
+"organisme": "SQI-Direction immobilière Centre-ville de Québec",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1748245",
+"titre": "Lot 616 – Système de lavage de vitres - Hôpital Pierre-Le Gardeur-Unités de soins-Terrebonne-Agrandissement et réaménagement au 911, montée des Pionniers, Terrebonne (Québec) J6V 2H2",
+"codes": [
+"72000000",
+"30222400",
+"72100000",
+"72131600"
+],
+"nature": "travaux",
+"organisme": "SQI - Gestion de projets",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1751210",
+"titre": "Installation d'un système de lavage de vitre",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Parc olympique",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1752010",
+"titre": "Service de lavage des vitres aux habitations de l'OMHM",
+"lots": [
+"Route 9360",
+"Route 9465",
+"Route Manoirs",
+"Route 9355",
+"Route SR",
+"Route 9345",
+"Route SGLA",
+"Route 9460",
+"Route 9340",
+"Route 9365"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "OMH de Montréal (OMHM)",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1752341",
+"titre": "Lavage des caméras et des vitres des bâtiments municipaux de l'arrondissement d'Anjou",
+"codes": [],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement d'Anjou",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1756246",
+"titre": "Installation d'un système pour laver les fenêtres au niveau 611",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Parc olympique",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1759526",
+"titre": "NETTOYAGE EXTÉRIEUR DES VITRES DU SIÈGE SOCIAL SITUÉ AU 1125 GRANDE ALLÉE OUEST",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Régie de l'assurance maladie du Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1762794",
+"titre": "BEAULIEU - lavage a pression piscine POUR BAT:9999",
+"codes": [
+"91111602",
+"S9"
+],
+"nature": "services",
+"organisme": "Ville de Montréal",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1765852",
+"titre": "Travaux de remplacement de portes et fenêtres ainsi que des travaux divers sur la terrasse de la Vieille Brasserie à l’arrondissement de Lachine",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Ville de Montréal - Arrondissement de Lachine",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1775329",
+"titre": "23-547 (VD) Services regroupés d’entretien général, de surveillance et d’entretien électromécanique, ainsi que d’entretien et de nettoyage extérieur pour le Casino du Lac-Leamy incluant l’hôtel Hilton, le théâtre et le CPE",
+"codes": [
+"72000000",
+"72102200",
+"72102300"
+],
+"nature": "travaux",
+"organisme": "Loto-Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1776724",
+"titre": "SERVICES DE LAVAGE DE VITRES",
+"lots": [
+"Lot 04",
+"Lot 02",
+"Lot 03",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre Intégré de Santé et de Services Sociaux de l'Outaouais",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1777090",
+"titre": "Service de lavage de vitres d'édifices municipaux",
+"codes": [
+"76111500",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Drummondville",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1782634",
+"titre": "Entretien ménager et nettoyage des tapis du siège social",
+"codes": [
+"91111601",
+"76110000",
+"76111500",
+"76111501",
+"76111504",
+"76111505",
+"76111601",
+"76111602",
+"76111604",
+"76111605"
+],
+"nature": "services",
+"organisme": "Société de l'assurance automobile du Québec",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1785196",
+"titre": "Service de lavage de vitres pour divers bâtiments de la Ville de Montréal",
+"lots": [
+"Lot 01",
+"Lot 05",
+"Lot 04",
+"Lot 02",
+"Lot 06",
+"Lot 03"
+],
+"codes": [
+"76111504",
+"76110000",
+"76111601"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de l'approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1785871",
+"titre": "École Saint-Louis-de-France St-Jacques - Rénovation de la toiture, des fenêtres et mise à niveau du CVAC - Projet 2023-094-19-20RM",
+"codes": [
+"81201500"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Samares",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1787106",
+"titre": "Service d'Hygiène et Salubrité",
+"codes": [
+"76101502",
+"76110000",
+"76111500",
+"76111501",
+"76111503",
+"76111504",
+"76111505",
+"76111506"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Laval",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1787943",
+"titre": "Toiles, stores et fenêtres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Laval",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1793183",
+"titre": "Contrat d'entretien ménager pour le Complexe aquatique multifonctionnel à Lévis",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "Ville de Lévis",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1799041",
+"titre": "Lavage annuel des vitres intérieures en hauteur",
+"codes": [
+"76000000",
+"76110000"
+],
+"nature": "services",
+"organisme": "Société du Palais des Congrès de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1800212",
+"titre": "Nettoyage des fenêtres campus principal UQAC",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université du Québec à Chicoutimi",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1804964",
+"titre": "SERVICE DE LAVAGE DE VITRES",
+"lots": [
+"Lot 01",
+"Lot 03",
+"Lot 02",
+"Lot 04"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre Intégré de Santé et de Services Sociaux de l'Outaouais",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1806483",
+"titre": "Fourniture de services d'entretien ménager à la bibliothèque L'Octogone de l'arrondissement LaSalle",
+"codes": [
+"76111500",
+"76111501",
+"76111504",
+"76111505",
+"76111604"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement Lasalle",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1807694",
+"titre": "Changement complet de la brique et des fenetres du batiment principal à l'école St John Fisher SR (Pointe-Claire)",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "La Commission scolaire Lester-B.-Pearson",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1809619",
+"titre": "SERVICE DE LAVAGE DE VITRES, DE CADRAGES ET DE FENÊTRES DE DIFFÉRENTS SITES DE LA VILLE DE SAINT-EUSTACHE ET DE SES PARTENAIRES",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Saint-Eustache",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1809869",
+"titre": "Mise à niveau et remplacement de fenêtre du 2e étage et réfection de toiture (St-Malachie)",
+"codes": [
+"72100000",
+"72101900",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire de la Côte-du-Sud",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1809934",
+"titre": "Nettoyage des vitres",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-Sud-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1812384",
+"titre": "Lot de remplacement de fenêtres et de portes aux 146 à 182, rue Bérard et aux 5158 et 5160, avenue de Gaspé à Montréal",
+"codes": [
+"72100000",
+"72101500",
+"72102300",
+"72102302",
+"72131800"
+],
+"nature": "travaux",
+"organisme": "Société d'habitation et de développement de Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1813724",
+"titre": "Nettoyage des vitres - Bâtiments municipaux",
+"lots": [
+"Option A",
+"Option B"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Longueuil",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1813906",
+"titre": "Lavage des vitres de la bibliothèque Reginald-J.-P.-Dawson",
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "Ville de Mont-Royal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1818168",
+"titre": "Lavage des vitres intérieures de l’atrium et de celles des garde-corps sur les étages du siège social de la CNESST",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Commission des normes, de l'équité, de la santé et de la sécurité du travail",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1818409",
+"titre": "Nettoyage extérieur à l’Amphithéâtre Cogeco",
+"codes": [
+"72000000",
+"72101800"
+],
+"nature": null,
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1819651",
+"titre": "Service de lavage extérieur de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Granby",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1821130",
+"titre": "SERVICES DE LAVAGES DES VITRES INTÉRIEURES ET EXTÉRIEURES AINSI QUE DU PAREMENT DU SIÈGE SOCIAL",
+"codes": [
+"76111504",
+"76110000",
+"76111500",
+"76111501"
+],
+"nature": "services",
+"organisme": "Commission des normes, de l'équité, de la santé et de la sécurité du travail",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1821164",
+"titre": "23-568 (MAG) Services de lavage de vitres et autres travaux d’entretien effectués en hauteur pour son siège social et les casinos de Montréal et du Lac-Leamy",
+"lots": [
+"Lot 2 - Lotim",
+"Lot 3 - Casino et Hilton Lac-Leamy",
+"Lot 1 - Casino de Montréal"
+],
+"codes": [
+"76111504",
+"76110000",
+"76111501"
+],
+"nature": "services",
+"organisme": "Loto-Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1821879",
+"titre": "Remplacement de portes et fenêtre - Hôtel de ville",
+"codes": [],
+"nature": "travaux",
+"organisme": "Municipalité de Labelle",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1822935",
+"titre": "Remplacement de la toiture de l'entrée du service de garde, de l'escalier de secours et réparation des fenêtres d'aluminium de l'école Jean-Rivard de Plessisville (043).",
+"codes": [
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire des Bois-Francs",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1824005",
+"titre": "Remplacement des portes, fenêtres, balcons et travaux connexes - Habitations Workman-Delisle B",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "OMH de Montréal (OMHM)",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1829859",
+"titre": "Services d'entretien ménager pour le Centre de formation du Service de Police de la Ville de Montréal",
+"codes": [
+"91111601",
+"76110000",
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de l'approvisionnement",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1830176",
+"titre": "ENSEMBLE DE NETTOYAGE VITRE",
+"codes": [
+"47131824"
+],
+"nature": "biens",
+"organisme": "Centre de services scolaire du Val-des-Cerfs",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1831896",
+"titre": "Service de lavage de vitres au Campus Longueuil",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université de Sherbrooke -Service des ressources financières- Section de l'approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1834725",
+"titre": "Appel d'offres public de services spécialisés pour l'entretien sanitaire de l'école primaire Les Perséides",
+"codes": [
+"91111601"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de la Côte-du-Sud",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1835246",
+"titre": "Service de lavage de vitres",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CISSS Montérégie-Ouest",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1835331",
+"titre": "Service de lavage de vitres pour divers bâtiments de la Ville de Montréal",
+"lots": [
+"Lot 03",
+"Lot 01",
+"Lot 02",
+"Lot 05",
+"Lot 06",
+"Lot 04"
+],
+"codes": [
+"76111504",
+"76110000",
+"76111601"
+],
+"nature": "services",
+"organisme": "Ville de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1838261",
+"titre": "Service d'entretien et de conciergerie à l'école Le Phare de Port-Daniel",
+"codes": [
+"76110000",
+"76111500"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire René-Lévesque",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1842133",
+"titre": "Service de lavage de vitres extérieures à exécution sur demande",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Grandes Seigneuries",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1843352",
+"titre": "Acquisition et Installation d'habillage de fenêtres pour la Maison Alternative de Dorval (MA Dorval)",
+"codes": [
+"49241706"
+],
+"nature": "biens",
+"organisme": "Centre intégré universitaire de santé et de services sociaux de l'Ouest-de-l'Île-de-Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1846912",
+"titre": "Services d'installation d'un système de lavage de fenêtres",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1848309",
+"titre": "Nettoyage de fenêtres dans divers établissements",
+"codes": [
+"76110000",
+"76111500",
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Mille-Îles",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1848353",
+"titre": "Service de vitrerie pour la réparation des verres scellés et des vitres du campus",
+"codes": [
+"72160000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Université Laval",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1849496",
+"titre": "Entretien ménager des bâtiments - Année 2025-2026",
+"codes": [
+"76111500",
+"72102703",
+"76101502",
+"76110000",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Rosemère",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1851521",
+"titre": "Lavage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Office Municipal d'Habitation de Saguenay",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-1851559",
+"titre": "SERVICES DE NETTOYAGE AU CENTRE HOSPITALIER DE LANAUDIÈRE (CHDL)",
+"codes": [
+"76111500",
+"72102703",
+"76110000",
+"76111504",
+"76111602"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Lanaudière",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20000920",
+"titre": "Lavage de Vitres_CSEM",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Commission Scolaire English-Montreal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20004420",
+"titre": "Services d'entretien ménager",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Centre de services Scolaire des Phares",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20004826",
+"titre": "Nettoyage des fenêtre en hauteur campus Jules Arsenault",
+"codes": [
+"72153501"
+],
+"nature": "services",
+"organisme": "Université du Québec de l'Abitibi-Témiscamingue (UQAT)",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20005036",
+"titre": "Contrat de service d’entretien - Nettoyage des fenêtres",
+"codes": [
+"72153501"
+],
+"nature": "services",
+"organisme": "Commission Scolaire Riverside",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20005080",
+"titre": "Service de nettoyage des vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement de Mercier–Hochelaga-Maisonneuve",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20009432",
+"titre": "SERVICE DE NETTOYAGE DE FENÊTRES et VITRES",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-ouest-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20009809",
+"titre": "Lavage de vitres",
+"lots": [
+"Lot 01",
+"Lot 03",
+"Lot 02"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "HEC Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20011236",
+"titre": "Services d'entretien ménager pour le Centre de formation du Service de Police de la Ville de Montréal",
+"codes": [
+"91111601",
+"76110000",
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de l'approvisionnement",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20015811",
+"titre": "Services de lavage des vitres intérieures et extérieures ainsi que du parement du siège sociale de la CNESST",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Commission des normes, de l'équité, de la santé et de la sécurité du travail",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20016860",
+"titre": "Honoraires professionnels - Phase 2 - École St-Joseph Réfection toiture et remplacement fenêtres",
+"codes": [
+"81200000"
+],
+"nature": "services",
+"organisme": "CENTRE DE SERVICES SCOLAIRE DE L’OR-ET-DES-BOIS",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20018356",
+"titre": "Commande ouverte entretien des fenêtres",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de la région de Sherbrooke",
+"attendu": "ambigu",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20021919",
+"titre": "Remplacement des fenêtres - 212, 6e rue de la Pointe, Shawinigan (Québec) G9N 8B6",
+"codes": [
+"72152400",
+"72100000",
+"72101902",
+"72101903",
+"72102000",
+"72102400",
+"72102500",
+"72102600",
+"72102602",
+"72153000"
+],
+"nature": "travaux",
+"organisme": "SQI-Direction immobilière Mauricie, Centre-du-Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20025419",
+"titre": "Services de lavage des vitres au 801 rue Brennan et au 1501 rue de Bleury (3 lots)",
+"lots": [
+"Lot 2 - Nettoyage des parois intérieurs et extérieurs au 1501 rue de Bleury",
+"Lot 3 – Lavage des vitres au 801 rue Brennan",
+"Lot 1 –Nettoyage des murs rideaux au 1501 rue de Bleury"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Société d'habitation et de développement de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20028408",
+"titre": "Services d'entretien ménager - Bâtiments municipaux (2025 et 2026)",
+"lots": [
+"Lot #5 - Centre culturel",
+"Lot #2 - Garage municipal",
+"Lot #3 - Usine de filtration et station de prétraitement",
+"Lot #4 - Caserne incendie",
+"Lot #1 - Mairie"
+],
+"codes": [
+"76111500",
+"76110000",
+"76111501",
+"76111504",
+"76111600"
+],
+"nature": "services",
+"organisme": "Ville de Roberval",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20030830",
+"titre": "Service de conciergerie pour les arénas pour 1 année",
+"codes": [
+"76110000",
+"76111500",
+"76111501",
+"76111504",
+"76111600"
+],
+"nature": "services",
+"organisme": "Ville de Salaberry-de-Valleyfield",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20032442",
+"titre": "Services techniques / Entretien des gouttières et des drains de toit sur l’ensemble des propriétés de la Commission",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Commission de la capitale nationale du Québec",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20034203",
+"titre": "Londres : entretien ménager à la résidence officielle",
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ministère des Relations internationales et de la Francophonie",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20035841",
+"titre": "SERVICES D'ENTRETIEN MÉNAGERS DES BÂTIMENTS MUNICIPAUX",
+"codes": [
+"76111500",
+"72102703",
+"76101502",
+"76110000",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Sainte-Agathe-des-Monts",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20038598",
+"titre": "Lavage de vitres - Bâtiments municipaux - 2025, 2026 et 2027",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Joliette - Approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20042132",
+"titre": "Nettoyage et remplacement des câbles des fenêtres - École Jeanne Mance",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Chênes",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20042243",
+"titre": "Services d’entretien ménager des campus de l’UQTR à Trois-Rivières et Drummondville",
+"lots": [
+"Lot 02 - Campus de Drummondville",
+"Lot 01 - Campus de Trois-Rivières"
+],
+"codes": [
+"76110000",
+"76101502",
+"76111500",
+"76111501",
+"76111504",
+"76111600",
+"76111604"
+],
+"nature": "services",
+"organisme": "Université du Québec à Trois-Rivières",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20042830",
+"titre": "Entretien ménager des locaux de l'hôtel de ville, salle du conseil et maison de la culture du 1er mai 2025 au 31 décembre 2026, avec une (1) option de renouvellement pour 2027",
+"codes": [
+"76111500",
+"76101502",
+"76110000",
+"76111501",
+"76111504",
+"76111600",
+"76111604"
+],
+"nature": "services",
+"organisme": "Ville de Mascouche",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20043146",
+"titre": "Service nettoyage des fenêtres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20043498",
+"titre": "Installation de câbles de positionnement pour système de lavage de vitre",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Parc olympique",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20046599",
+"titre": "Entretien ménager",
+"codes": [
+"76111500",
+"76110000",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Cantons-Unis de Stoneham-et-Tewkesbury",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20046737",
+"titre": "NETTOYAGE DES VITRES ET REVÊTEMENT DES IMMEUBLES MUNICIPAUX 2025-2026-2027",
+"codes": [
+"72153501",
+"76110000",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de L'Assomption",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20046817",
+"titre": "Remplacement portes, fenêtres et réfection balcons coursives",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "OMH de Montréal (OMHM)",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20047884",
+"titre": "Lavage de vitres",
+"lots": [
+"Lot 03",
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20049211",
+"titre": "Nettoyage des vitres de divers bâtiments situés sur le territoire de la ville de Trois-Rivières",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Trois-Rivières",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20050260",
+"titre": "Services d'entretien ménager pour le Centre de formation du Service de Police de la Ville de Montréal",
+"codes": [
+"91111601",
+"76110000",
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de la Gestion et de la Planification des Immeubles",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20050350",
+"titre": "RÉFECTION D’ENVELOPPE, BALCONS, COURS ANGLAISES, PORTES ET FENÊTRES AUX HABITATIONS RACHEL",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "OMH de Montréal (OMHM)",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20054042",
+"titre": "Lavage des vitres du CISSSMC",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Montérégie-Centre",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20054271",
+"titre": "Services de lavage des vitres extérieures (3 ans)",
+"codes": [
+"76111504",
+"76111600"
+],
+"nature": "services",
+"organisme": "Université du Québec à Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20056314",
+"titre": "Lavage de vitres extérieurs 2025-2027",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Cégep de Saint-Jérome",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20057385",
+"titre": "Entretien, évolution et exploitation des infrastructures technologiques",
+"lots": [
+"1 - Conseiller spécialisé en technologies – Serveurs Windows et infonuagique, niveau intermédiaire",
+"6- Conseiller spécialiste en exploitation des infras techno – Windows Serveur et infonuagique",
+"5 - Conseiller spécialisé en gestion de stockage et sauvegarde, niveau intermédiaire",
+"4 - Conseiller en serveurs spécialisés, niveau intermédiaire",
+"3 - Conseiller spécialisé en CTI, niveau intermédiaire",
+"2 - Conseiller en automatisation, niveau intermédiaire"
+],
+"codes": [
+"81160000"
+],
+"nature": "services",
+"organisme": "Régie de l'assurance maladie du Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20059330",
+"titre": "24-536 (NR) Services regroupés d’entretien général, de surveillance et d’entretien électromécanique, ainsi que d’entretien et de nettoyage extérieur pour les salons de jeux de Trois-Rivières et de Québec",
+"lots": [
+"Lot 1 : Salon de jeux de Trois-Rivières",
+"Lot 2 : Salon de jeux de Québec"
+],
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Loto-Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20062146",
+"titre": "Lavage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20064512",
+"titre": "Lavage des vitres – Divers édifices municipaux",
+"lots": [
+"Section A - Lavage de vitres - Service des TP",
+"Section B - Lavage de vitres - Service de l'eau et matières résiduelles"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Gatineau",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20066264",
+"titre": "Entretien ménager et de terrain école Boisjoli_2025-2028",
+"codes": [
+"76110000",
+"70111706",
+"72101507"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire du Pays-des-Bleuets",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20066764",
+"titre": "Nettoyage et remplacement des câbles des fenêtres -Pavillion Mayrand et des Arts",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Chênes",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20070099",
+"titre": "Entretien ménager - Pavillon le Phénix-du-Savoir 25-28",
+"codes": [
+"76111500",
+"76111501",
+"76111504",
+"76111505"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire du Lac-Abitibi",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20070334",
+"titre": "Entretien, installation et réparation de portes et fenêtres",
+"codes": [
+"72152400",
+"72102602"
+],
+"nature": "travaux",
+"organisme": "Université du Québec à Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20070424",
+"titre": "Nettoyage extérieur de l'amphithéâtre",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20071242",
+"titre": "Travaux de peinture des portes et fenêtres - Palais Montcalm",
+"codes": [
+"72102401"
+],
+"nature": "travaux",
+"organisme": "Ville de Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20072664",
+"titre": "Service pour le lavage des vitres extérieures et intérieures non accessibles du campus de l'Université Laval",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20073834",
+"titre": "Lavage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Boucherville",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20075312",
+"titre": "70100_CS2_Consultant spécialisé en lavage de vitres",
+"codes": [
+"81100000",
+"81200000"
+],
+"nature": "services",
+"organisme": "Université de Montréal - DPMI",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20075734",
+"titre": "Acquisition du service d'entretien ménager pour des édifices de la Ville de Montréal",
+"lots": [
+"Lot 10",
+"Lot 01",
+"Lot 09",
+"Lot 04",
+"Lot 06",
+"Lot 11",
+"Lot 03",
+"Lot 07",
+"Lot 08",
+"Lot 05",
+"Lot 02"
+],
+"codes": [
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de l'approvisionnement",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20076448",
+"titre": "Service de lavage de vitres dans différents bâtiments de la Ville de Laval",
+"lots": [
+"Lot 01",
+"Lot 02"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20083743",
+"titre": "Lavage de vitres - Secteurs Sud et Est",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal / BDA",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20084230",
+"titre": "Lavage de vitres - Secteurs Nord et Ouest",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal / BDA",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20084514",
+"titre": "Installation, réparation et entretien des portes et fenêtres industrielles",
+"codes": [
+"72154032",
+"72101505"
+],
+"nature": "travaux",
+"organisme": "Ville de Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20085665",
+"titre": "Lavage sous pression et peinture de la pataugeoire",
+"codes": [
+"72153504"
+],
+"nature": "services",
+"organisme": "Ville de Pointe-Claire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20087377",
+"titre": "Nettoyage extérieur et décontamination de la structure de plancher du RDC sous des classes modulaires - École St-Maxime Annexe",
+"codes": [
+"76101503",
+"72153500",
+"72153501",
+"76110000"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Laval",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20088108",
+"titre": "Entretien Ménager: Grand ménage et lavage de vitres -Rez",
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Champlain Regional College",
+"attendu": "menager_vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20090718",
+"titre": "Nettoyage des vitres extérieures et intérieures Campus Principal, Capus de la santé, Parc Innovation et Fondation",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Université de Sherbrooke -Service des ressources financières- Section de l'approvisionnement",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20091443",
+"titre": "Service de lavage de vitres de la Tour - Section Est et Ouest",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20092490",
+"titre": "Installation, réparation et remplacement de plexiglas, de fenêtre ou d'accessoires de fenêtres",
+"codes": [
+"72154032",
+"72000000",
+"72100000"
+],
+"nature": "travaux",
+"organisme": "Ville de Salaberry-de-Valleyfield",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20093550",
+"titre": "Travaux d'entretien ménager",
+"codes": [
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Réseau de transport de Longueuil",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20094027",
+"titre": "Installation, réparation et entretien de portes et de fenêtres industrielles",
+"codes": [
+"72152400"
+],
+"nature": "travaux",
+"organisme": "Ville de Québec",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20096329",
+"titre": "Remplacement des fenêtres et travaux connexes à l'école De L'Assomption de Fabre",
+"codes": [
+"80111617"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire du Lac-Témiscamingue",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20096973",
+"titre": "NETTOYAGE DE FENÊTRES PAR DRONES – PAVILLONS E ET K DE L'HGJ DE MONTRÉAL",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Santé Québec Centre-Ouest-de-l’Île-de-Montréal Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20101609",
+"titre": "Service de nettoyage de vitres extérieures et en hauteur",
+"lots": [
+"Lot 3 - Nettoyage de vitres extérieures",
+"Lot 2 - Nettoyage de vitres extérieures",
+"Lot 1 - Nettoyage de vitres extérieures",
+"Lot 5 - Nettoyage de vitres extérieures",
+"Lot 6 - Nettoyage en hauteur (gymnase)",
+"Lot 7 - Nettoyage en hauteur (gymnase)",
+"Lot 4 - Nettoyage de vitres extérieures"
+],
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de la Beauce-Etchemin",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20103144",
+"titre": "Contrat à exécution sur demande pour l’entretien et le nettoyage des fenêtres Levesque",
+"codes": [
+"72152400"
+],
+"nature": "travaux",
+"organisme": "Centre de services scolaire des Chênes",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20103590",
+"titre": "SERVICES DE NETTOYAGE D’AUTOCOLLANTS DANS LES INFRASTRUCTURES D’EXO (Lot 2) GARES, GARAGES, TERMINUS",
+"codes": [
+"76111600",
+"72153500",
+"72153501",
+"72154068",
+"76111501",
+"76111504",
+"76111505",
+"76111507"
+],
+"nature": "services",
+"organisme": "Réseau de Transport Métropolitain (EXO)",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20104202",
+"titre": "SERVICES D'ENTRETIEN MÉNAGERS DES BÂTIMENTS MUNICIPAUX",
+"codes": [
+"76111500",
+"76101502",
+"76101503",
+"76111501",
+"76111504",
+"76111505",
+"76111601",
+"76111604"
+],
+"nature": "services",
+"organisme": "Ville de Sainte-Agathe-des-Monts",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20104718",
+"titre": "SERVICE D'ENTRETIEN MÉNAGER DES BÂTIMENTS MUNICIPAUX POUR L'ANNÉE 2026 ET DEUX ANNÉES OPTIONNELLES 2027 ET 2028",
+"codes": [
+"72101507",
+"76111500"
+],
+"nature": "services",
+"organisme": "Municipalité des Cèdres",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20104806",
+"titre": "Acquisition du service d'entretien ménager pour des édifices de la Ville de Montréal",
+"lots": [
+"Lot 08",
+"Lot 09",
+"Lot 10",
+"Lot 11",
+"Lot 01",
+"Lot 03",
+"Lot 02",
+"Lot 04",
+"Lot 05",
+"Lot 06",
+"Lot 07"
+],
+"codes": [
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de la Gestion et de la Planification des Immeubles",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20105356",
+"titre": "Travaux de construction pour le projet : Rénovation des postes de garde, fenêtres et climatisation au CENTRE D'HÉBERGEMENT DE VERDUN",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20106163",
+"titre": "Services d'entretien ménager Holy Family",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Cégep de Saint-Félicien",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20106611",
+"titre": "Entretien ménager du pavillon Louise Harel et du complexe sportif",
+"codes": [
+"76110000",
+"76101502",
+"76101503",
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "Collège Lionel-Groulx",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20109338",
+"titre": "Entretien ménager du CMQ",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Cégep de Trois-Rivières",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20109672",
+"titre": "Service de lavage de vitres dans différents bâtiments de 4 étages et plus de la Ville de Laval",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Laval",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20111789",
+"titre": "Nettoyage des vitres des bâtiments municipaux pour l'année 2026 et deux années optionnelles",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Delson",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20112052",
+"titre": "Lavage des fenêtres du CISSS de Chaudière-Appalaches",
+"lots": [
+"Lot 03 - Lotbinière Nouvelle-Beauce",
+"Lot 01 - Lévis",
+"Lot 05 - Beauce",
+"Lot 02 - Montmagny",
+"Lot 04 - Thetford"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CISSS de Chaudière-Appalaches",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20112311",
+"titre": "Remplacement des vitrages - Passerelle pavillon sciences santé",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Université du Québec à Chicoutimi",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20121334",
+"titre": "Remplacer les deux portes et vitres extérieurs",
+"codes": [
+"72152400"
+],
+"nature": "travaux",
+"organisme": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20125115",
+"titre": "Travaux de nettoyage haute pression",
+"codes": [
+"76110000"
+],
+"nature": "services",
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20127801",
+"titre": "Nettoyage extérieur de l’Amphithéâtre",
+"codes": [
+"72153501"
+],
+"nature": "services",
+"organisme": "Ville de Trois-Rivières",
+"attendu": "connexe",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20129382",
+"titre": "Nettoyage des vitres 2026",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Collège John Abbott",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20129729",
+"titre": "Lavage de portes et de fenêtres pour les établissements du Centre de services scolaire des Trois-Lacs",
+"codes": [
+"76111504",
+"76110000",
+"76111500"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Trois-Lacs",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20136530",
+"titre": "Entretien des fenêtres guillotines Arcon ( CH CHAMPLAIN )",
+"codes": [
+"72154032"
+],
+"nature": "travaux",
+"organisme": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20138244",
+"titre": "Service de lavage de vitres extérieures à exécution sur demande",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Grandes Seigneuries",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20138683",
+"titre": "SERVICE DE NETTOYAGE DES VITRES ET FENÊTRES CAVENDISH & MONT-SINAI (12 Sites)",
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "CIUSSS du Centre-ouest-de-l'Île-de-Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20139638",
+"titre": "Lavage des fenêtres du CIUSSS MCQ",
+"lots": [
+"Lot 02 Centre-de-la-Mauricie (CM)",
+"Lot 06 Arthabaska-et-de-L’Érable (AE)",
+"Lot 04 Bécancour-Nicolet-Yamaska (BNY)",
+"Lot 05 Maskinongé (Maski)",
+"Lot 03 Vallée-de-la-Batiscan (VB)",
+"Lot 07 Drummondville (D)",
+"Lot 01 Trois-Rivières (T-R)",
+"Lot 08 Haut-Saint-Maurice (HSM)"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Mauricie-et-Centre-du-Québec – Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20141382",
+"titre": "Service de lavage de vitres, de cadrages et de fenêtres de différents sites de la Ville de Saint-Eustache et de ses partenaires",
+"codes": [
+"76111500"
+],
+"nature": null,
+"organisme": "Ville de Saint-Eustache",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20142463",
+"titre": "Service de lavage de vitres (lots 1 et 2)",
+"lots": [
+"Lot 02",
+"Lot 01"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "CISSS Montérégie-Ouest",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20143094",
+"titre": "Fourniture de service en nettoyage de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire De La Jonquière",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20143657",
+"titre": "Fourniture et livraison d'un système de démontage des baies vitrées",
+"codes": [
+"27000000"
+],
+"nature": "biens",
+"organisme": "Ville de Drummondville",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20144042",
+"titre": "SERV. NETTOYAGE DE FENÊTRES ET COMPOSANTES",
+"codes": [
+"76110000",
+"76111500",
+"76111501",
+"76111504",
+"76111600"
+],
+"nature": "services",
+"organisme": "Centre intégré de santé et de services sociaux de Lanaudière",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20147035",
+"titre": "CLIM-2526S_LAVAGE DE VITRES",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Cégep Limoilou",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20147630",
+"titre": "Service de nettoyage de vitres extérieures et intérieures",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de la Beauce-Etchemin",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20147712",
+"titre": "Service de vitrerie pour la réparation des verres scellés et des vitres du campus",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Université Laval",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20148206",
+"titre": "LAVAGE DE VITRE",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Montérégie-Est",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20148965",
+"titre": "Travaux de vitrerie au campus de Montréal, matériaux et main-d'oeuvre.",
+"codes": [
+"76111504",
+"72101507",
+"76110000"
+],
+"nature": "services",
+"organisme": "Université de Montréal - Direction des immeubles",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20149111",
+"titre": "Service de lavage des vitres – Édifice Constance Provost",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Gatineau",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20150711",
+"titre": "Lavage des vitres et des caméras des bâtiments municipaux de l’arrondissement d’Anjou",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Arrondissement d'Anjou",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20152985",
+"titre": "Lavage des vitres, parements et pare-soleils au Siège social de la SAAQ",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Société de l'assurance automobile du Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20153301",
+"titre": "Installation vitrage, pose de plinthes, aménagement de comptoirs de salles de bain et installation d'un bureau ( 1595, ONTARIO)",
+"codes": [
+"72000000"
+],
+"nature": "travaux",
+"organisme": "Santé Québec - Centre-Sud-de-l’Île-de-Montréal Universitaire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20154159",
+"titre": "Réfection de l’étanchéité de la toiture, des fenêtres et des murs rideaux de la mairie de Pierrefonds-Roxboro",
+"codes": [
+"72101500"
+],
+"nature": "travaux",
+"organisme": "Ville de Montréal - Arrondissement de Pierrefonds-Roxboro",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20154407",
+"titre": "SERVICES PROFESSIONNELS- PLANS, DEVIS ET SURVEILLANCE DES TRAVAUX - Restauration des portes et fenêtres Moulin Neuf",
+"codes": [
+"81101502",
+"81100000",
+"81101505",
+"81101508",
+"81101513"
+],
+"nature": "services",
+"organisme": "Ville de Terrebonne",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20156362",
+"titre": "SERVICES DE NETTOYAGE ET LAVAGE INTÉRIEUR ET EXTÉRIEUR DES VITRES DU PARC OLYMPIQUE",
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20156656",
+"titre": "Rempl.fenêtres et nettoyage réseau de chauffage école Ulluriaq",
+"codes": [
+"81101508"
+],
+"nature": "services",
+"organisme": "Commission scolaire Kativik",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20156675",
+"titre": "Rempl.fenêtres et nettoyage réseau de chauffage école Ulluriaq",
+"codes": [
+"81101605",
+"81101500"
+],
+"nature": "services",
+"organisme": "Commission scolaire Kativik",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20157472",
+"titre": "Lavage de vitres -CIUSSSCN",
+"lots": [
+"Lot 01 - Québec",
+"Lot 04 - Hôpital La Malbaie",
+"Lot 02 - Portneuf",
+"Lot 03 - Hôpital Baie-Saint-Paul"
+],
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Capitale-Nationale – Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20160686",
+"titre": "Remplacement de neuf (9) fenêtres à l'hôtel de ville",
+"codes": [
+"30170000"
+],
+"nature": "biens",
+"organisme": "Ville de Marieville",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20161186",
+"titre": "Entretien ménager à l'ED 1 à Amos",
+"codes": [
+"76111500",
+"76111501",
+"76111504"
+],
+"nature": "services",
+"organisme": "SQI-Direction immobilière Abitibi-Témiscamingue, Nord-du-Québec",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20162047",
+"titre": "Lavage des vitres des divers bâtiments municipaux",
+"codes": [
+"76111504",
+"72101507",
+"72153501"
+],
+"nature": "services",
+"organisme": "Ville de Pointe-Claire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20163345",
+"titre": "SCAEC - Service de nettoyage extérieur de cendriers urbains 2025",
+"codes": [
+"76111600"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service de la concertation des arrondissements",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20164252",
+"titre": "Service de lavage de vitres, fenêtres et balcons",
+"codes": [
+"76110000",
+"76111504"
+],
+"nature": "services",
+"organisme": "Santé Québec Est-de-l’Île-de-Montréal – Universitaire",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20167806",
+"titre": "Inspection des lignes de vie et lavage des vitres en hauteur",
+"lots": [
+"Lot 01",
+"Lot 02"
+],
+"codes": [
+"76111504",
+"76110000"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20172781",
+"titre": "Services en architecture - Cuisinettes, salles de toilettes et rebords de fenêtres",
+"codes": [
+"81101508",
+"81100000"
+],
+"nature": "services",
+"organisme": "Collège Ahuntsic",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20176384",
+"titre": "Nettoyage domestique du Centre socio-récréatif",
+"lots": [
+"Option A (1 an)",
+"Option B (3 ans)"
+],
+"codes": [
+"76111500",
+"76110000",
+"76111501",
+"76111503",
+"76111504",
+"76111505"
+],
+"nature": "services",
+"organisme": "Ville de Sept-Îles",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20177681",
+"titre": "Services d’entretien ménager de neuf (9) bâtiments du Grand parc de l’ouest - secteur Cap-Saint-Jacques",
+"codes": [
+"72101507"
+],
+"nature": "services",
+"organisme": "Ville de Montréal - Service Espace pour la vie, grands parcs et Mont-Royal",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20178188",
+"titre": "Service de lavage - Vitres d'édifices municipaux",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Drummondville",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20178766",
+"titre": "26-533 (MAG) Service de lavage des vitres et autres travaux d’entretien effectués en hauteur pour le casino et le Hilton du Lac-Leamy",
+"codes": [
+"76111504",
+"76110000",
+"76111501"
+],
+"nature": "services",
+"organisme": "Loto-Québec",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20179888",
+"titre": "Lavage de vitres - 2 lots",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire de Montréal / BDA",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20180550",
+"titre": "Contrat de services professionnels en architecture pour le remplacement des fenêtres de l'École La Poudrière",
+"codes": [
+"81100000"
+],
+"nature": "services",
+"organisme": "Centre de services scolaire des Chênes",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20180942",
+"titre": "Services professionnels pour l'entretien des murs rideaux et murs extérieurs – 801 Brennan",
+"codes": [
+"80111617"
+],
+"nature": "services",
+"organisme": "Société d'habitation et de développement de Montréal",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20181780",
+"titre": "SERVICES D'ENTRETIEN MÉNAGER DES BÂTIMENTS MUNICIPAUX",
+"codes": [
+"76111500",
+"76101502",
+"76101503",
+"76111501",
+"76111504",
+"76111505",
+"76111601",
+"76111604"
+],
+"nature": "services",
+"organisme": "Ville de Sainte-Agathe-des-Monts",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20183189",
+"titre": "Services d'entretien ménager - Bibliothèque (2027)",
+"codes": [
+"76110000",
+"72101507",
+"72101508",
+"76111500",
+"76111501",
+"76111504",
+"76111600"
+],
+"nature": "services",
+"organisme": "Ville de Roberval",
+"attendu": "menager",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20185411",
+"titre": "Service de lavage extérieur de vitres",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Granby",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-20189345",
+"titre": "Lavage de vitres extérieures – 2025 à 2027",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Ville de Terrebonne",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-604142",
+"titre": "Acquisition de licences Windows 7 et de Microfost 2010",
+"codes": [],
+"nature": "biens",
+"organisme": "Ville de Pointe-Claire",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-615421",
+"titre": "Modernisation en électricité du sytème de lavage de vitres Édifice Marie-Guyart",
+"codes": [
+"72000000",
+"C03"
+],
+"nature": "travaux",
+"organisme": "SQI-Direction immobilière Centre-ville de Québec",
+"attendu": "autre",
+"jeu": "temoin"
+},
+{
+"id": "ocds-ec9k95-695210",
+"titre": "Remplacement des fenêtres et scellement des parements",
+"codes": [
+"72100000"
+],
+"nature": "travaux",
+"organisme": "SQI-Direction immobilière Saguenay-Lac-Saint-Jean, Côte-Nord",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-761867",
+"titre": "Nettoyage sous pression pr béton et enduit béton /jet de sable Lot CRIQ-03500- 333, rue Franquet, Québec (Qc)",
+"codes": [
+"72100000",
+"72101801",
+"72101802",
+"72130000"
+],
+"nature": "travaux",
+"organisme": "Société québécoise des infrastructures",
+"attendu": "autre",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-811860",
+"titre": "NETTOYAGE ET LAVAGE INTÉRIEUR ET EXTERIEUR DES VITRES ET DES PORTES DU STADE, DU CENTRE SPORTIF ET DE LA TOUR DU PARC OLYMPIQUE",
+"codes": [
+"76111504"
+],
+"nature": "services",
+"organisme": "Parc olympique",
+"attendu": "vitres",
+"jeu": "reglage"
+},
+{
+"id": "ocds-ec9k95-968181",
+"titre": "Contrat de service - lavage de vitres",
+"codes": [],
+"nature": "services",
+"organisme": "Société d'habitation et de développement de Montréal",
+"attendu": "vitres",
+"jeu": "reglage"
+}
+]
+}

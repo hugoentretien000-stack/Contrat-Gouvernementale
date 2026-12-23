@@ -1,0 +1,598 @@
+{
+ "uri": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/4fa973fc-1f4d-4eff-a7b8-574aa5b0215a/download/mensuel_20240301_20240331.json.json",
+ "releases": [
+  {
+   "ocid": "ocds-ec9k95-1521927",
+   "id": "202431316441",
+   "date": "2024-03-13T16:04:41Z",
+   "language": "fr",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "MRC de Maria-Chapdelaine",
+     "id": "OP-20864",
+     "address": {
+      "streetAddress": "173, boul. St-Michel, ",
+      "locality": "Dolbeau-Mistassini",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G8L 4N9"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "Municipal": "1"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "MRC de Maria-Chapdelaine",
+    "id": "OP-20864"
+   }
+  },
+  {
+   "ocid": "ocds-ec9k95-1662232",
+   "id": "2024313154859",
+   "date": "2024-03-13T15:48:59Z",
+   "language": "fr",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "CISSS de Chaudière-Appalaches",
+     "id": "OP-19859",
+     "address": {
+      "streetAddress": "960 rue de la Concorde, ",
+      "locality": "Lévis",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G6W8A8"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "Municipal": "0"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "CISSS de Chaudière-Appalaches",
+    "id": "OP-19859"
+   }
+  },
+  {
+   "ocid": "ocds-ec9k95-455478",
+   "id": "2010927135419",
+   "date": "2010-09-27T13:54:19Z",
+   "language": "fr",
+   "tag": [
+    "contract"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Municipalité de Sainte-Martine.",
+     "id": "OP-32865",
+     "address": {
+      "streetAddress": "3, rue des Copains, ",
+      "locality": "Sainte-Martine",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J0S 1V0"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "Municipal": "1"
+     }
+    },
+    {
+     "name": "LES PAVAGES CHENAIL INC.",
+     "id": "FO-1651687",
+     "address": {
+      "streetAddress": "104, St-Rémi, C.P. 3220",
+      "locality": "Saint-Rémi",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J0L2L0"
+     },
+     "roles": [
+      "supplier"
+     ],
+     "details": {
+      "NEQ": "1142533042"
+     }
+    },
+    {
+     "name": "CONSTRUCTION DJL INC.",
+     "id": "FO-1651689",
+     "address": {
+      "streetAddress": "5025 boul. Lapinière",
+      "locality": "Brossard",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J4Z 0N5"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "NEQ": "1147218763"
+     }
+    },
+    {
+     "name": "LES PAVAGES ULTRA INC.",
+     "id": "FO-1651690",
+     "address": {
+      "streetAddress": "378 boul Saint-Jean-Baptiste",
+      "locality": "Mercier",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J6R 2L2"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "NEQ": "1145817632"
+     }
+    },
+    {
+     "name": "ALI EXCAVATION INC.",
+     "id": "FO-1651691",
+     "address": {
+      "streetAddress": "760 boul des Érables",
+      "locality": "Salaberry-de-Valleyfield",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J6T 6G4"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "NEQ": "1143616580"
+     }
+    },
+    {
+     "name": "SINTRA INC.",
+     "id": "FO-1651715",
+     "address": {
+      "streetAddress": "3600, chemin Dunant",
+      "locality": "Hatley",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "J0B 2C0"
+     },
+     "roles": [
+      "tenderer"
+     ],
+     "details": {
+      "NEQ": "1145755295"
+     }
+    }
+   ],
+   "buyer": {
+    "name": "Municipalité de Sainte-Martine.",
+    "id": "OP-32865"
+   },
+   "tender": {
+    "id": "SMTM 004",
+    "title": "Pavage et bordures, rue de la Ferme Sainte-Martine",
+    "deliveryarea": "16",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Municipalité de Sainte-Martine.",
+     "id": "OP-32865"
+    },
+    "items": [
+     {
+      "id": 72131701,
+      "description": "Classification UNSPSC principale",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "72131701",
+       "description": "Pavage ou revêtement de routes ou d'autoroutes"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "CATEGORY",
+        "id": "C03",
+        "description": "C03 - Autres travaux de construction"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d'appel d'offres",
+    "mainProcurementCategory": "works",
+    "additionalProcurementCategories": [
+     "Travaux de construction"
+    ],
+    "tenderPeriod": {
+     "startDate": "2010-09-27T13:54:19Z",
+     "endDate": "2010-10-05T11:00:00Z",
+     "durationInDays": 7
+    },
+    "numberOfTenderers": 5,
+    "tenderers": [
+     {
+      "id": "FO-1651687",
+      "name": "LES PAVAGES CHENAIL INC."
+     },
+     {
+      "id": "FO-1651689",
+      "name": "CONSTRUCTION DJL INC."
+     },
+     {
+      "id": "FO-1651690",
+      "name": "LES PAVAGES ULTRA INC."
+     },
+     {
+      "id": "FO-1651691",
+      "name": "ALI EXCAVATION INC."
+     },
+     {
+      "id": "FO-1651715",
+      "name": "SINTRA INC."
+     }
+    ],
+    "documents": [
+     {
+      "id": "2010927135419",
+      "url": "https://www.seao.ca/OpportunityPublication/avisconsultes.aspx?ItemId=74b30a01-c436-422d-b762-5524d72bbd13"
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-1651687",
+     "conform": "1",
+     "value": 67106.45,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1651689",
+     "conform": "1",
+     "value": 101414.8,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1651690",
+     "conform": "1",
+     "value": 78972.99,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1651691",
+     "conform": "1",
+     "value": 74968.95,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-1651715",
+     "conform": "1",
+     "value": 87591.92,
+     "valueUnit": "1"
+    }
+   ],
+   "awards": [
+    {
+     "id": "3254828",
+     "status": "active",
+     "date": "2010-10-05T00:00:00Z",
+     "value": {
+      "amount": 67106.45,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "id": "FO-1651687",
+       "name": "LES PAVAGES CHENAIL INC."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-ec9k95-521400",
+   "id": "2011823135646",
+   "date": "2011-08-23T13:56:46Z",
+   "language": "fr",
+   "tag": [
+    "contractTermination"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ministère des Ressources naturelles et des Forêts",
+     "id": "OP-279",
+     "address": {
+      "streetAddress": "5700, 4e Avenue Ouest, local D 413, ",
+      "locality": "Québec",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G1H 6R1"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "Municipal": "0"
+     }
+    },
+    {
+     "name": "Centre de production de plants forestiers de Québec inc.",
+     "id": "FO-185460",
+     "address": {
+      "streetAddress": "239A, côte Sainte-Anne",
+      "locality": "Sainte-Anne-de-Beaupré",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G0A 3C0"
+     },
+     "roles": [
+      "supplier"
+     ]
+    }
+   ],
+   "buyer": {
+    "name": "Ministère des Ressources naturelles et des Forêts",
+    "id": "OP-279"
+   },
+   "tender": {
+    "id": "600523324",
+    "title": "Production de plants forestiers en récipients ",
+    "deliveryarea": "3",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Ministère des Ressources naturelles et des Forêts",
+     "id": "OP-279"
+    },
+    "items": [
+     {
+      "id": 70141500,
+      "description": "Classification UNSPSC principale",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "70141500",
+       "description": "Production des cultures"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "CATEGORY",
+        "id": "S6",
+        "description": "S6 - Services de ressources naturelles"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "direct",
+    "procurementMethodDetails": "Contrat de gré à gré",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services-Services de nature technique"
+    ],
+    "tenderPeriod": {
+     "startDate": "2011-08-23T13:56:46Z"
+    },
+    "numberOfTenderers": 1,
+    "tenderers": [
+     {
+      "id": "FO-185460",
+      "name": "Centre de production de plants forestiers de Québec inc."
+     }
+    ],
+    "documents": [
+     {
+      "id": "2011823135646",
+      "url": "https://www.seao.ca/OpportunityPublication/avisconsultes.aspx?ItemId=aeb6b09b-db4b-4424-96de-a28f4f86e6b0"
+     }
+    ]
+   },
+   "awards": [
+    {
+     "id": "234981",
+     "status": "active",
+     "date": "2011-06-29T00:00:00Z",
+     "value": {
+      "amount": 1446819.15,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "id": "FO-185460",
+       "name": "Centre de production de plants forestiers de Québec inc."
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "234981",
+     "awardID": "234981",
+     "status": "terminated",
+     "period": {
+      "endDate": "2013-12-15T00:00:00Z"
+     },
+     "value": {
+      "amount": 173934.28,
+      "currency": "CAD"
+     },
+     "dateSigned": "2011-06-29T00:00:00Z"
+    }
+   ]
+  },
+  {
+   "ocid": "ocds-ec9k95-559762",
+   "id": "201241782811",
+   "date": "2012-04-17T08:28:11Z",
+   "language": "fr",
+   "tag": [
+    "contractTermination"
+   ],
+   "initiationType": "tender",
+   "parties": [
+    {
+     "name": "Ministère des Ressources naturelles et des Forêts",
+     "id": "OP-279",
+     "address": {
+      "streetAddress": "5700, 4e Avenue Ouest, local D 413, ",
+      "locality": "Québec",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G1H 6R1"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "Municipal": "0"
+     }
+    },
+    {
+     "name": "Consortium ad hoc formé du Groupe XYZ Civitas Inc., Michel Dubé, arpenteur-géomètre Inc. et Pierre Grondin, arpenteur-géomètre",
+     "id": "FO-262805",
+     "address": {
+      "streetAddress": "420, Charest Est",
+      "locality": "Québec",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G1K 8M4"
+     },
+     "roles": [
+      "supplier"
+     ]
+    },
+    {
+     "name": "Firme Martin Paradis arpenteur-géomètre Inc. et Procad Géomatique sencrl",
+     "id": "FO-262806",
+     "address": {
+      "streetAddress": "6780, 1re Avenue",
+      "locality": "Québec",
+      "region": "QC",
+      "countryName": "CAN",
+      "postalCode": "G1H 2W8"
+     },
+     "roles": [
+      "tenderer"
+     ]
+    }
+   ],
+   "buyer": {
+    "name": "Ministère des Ressources naturelles et des Forêts",
+    "id": "OP-279"
+   },
+   "tender": {
+    "id": "132012-5538",
+    "title": "Réalisation d'un contrat de rénovation cadastrale",
+    "deliveryarea": "17",
+    "status": "complete",
+    "procuringEntity": {
+     "name": "Ministère des Ressources naturelles et des Forêts",
+     "id": "OP-279"
+    },
+    "items": [
+     {
+      "id": 81151604,
+      "description": "Classification UNSPSC principale",
+      "classification": {
+       "scheme": "UNSPSC",
+       "id": "81151604",
+       "description": "Arpentage"
+      },
+      "additionalClassifications": [
+       {
+        "scheme": "CATEGORY",
+        "id": "S6",
+        "description": "S6 - Services de ressources naturelles"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Avis d'appel d'offres",
+    "mainProcurementCategory": "services",
+    "additionalProcurementCategories": [
+     "Services-Services professionnels"
+    ],
+    "tenderPeriod": {
+     "startDate": "2012-04-17T08:28:11Z",
+     "endDate": "2012-06-19T10:00:00Z",
+     "durationInDays": 63
+    },
+    "numberOfTenderers": 2,
+    "tenderers": [
+     {
+      "id": "FO-262805",
+      "name": "Consortium ad hoc formé du Groupe XYZ Civitas Inc., Michel Dubé, arpenteur-géomètre Inc. et Pierre Grondin, arpenteur-géomètre"
+     },
+     {
+      "id": "FO-262806",
+      "name": "Firme Martin Paradis arpenteur-géomètre Inc. et Procad Géomatique sencrl"
+     }
+    ],
+    "documents": [
+     {
+      "id": "201241782811",
+      "url": "https://www.seao.ca/OpportunityPublication/avisconsultes.aspx?ItemId=17f5c20e-4255-4412-80e3-9dcc07b32c1a"
+     }
+    ]
+   },
+   "bids": [
+    {
+     "id": "FO-262805",
+     "conform": "1",
+     "value": 1620000.0,
+     "valueUnit": "1"
+    },
+    {
+     "id": "FO-262806",
+     "conform": "1",
+     "value": 1620000.0,
+     "valueUnit": "1"
+    }
+   ],
+   "awards": [
+    {
+     "id": "104586",
+     "status": "active",
+     "date": "2012-08-27T00:00:00Z",
+     "value": {
+      "amount": 1620000.0,
+      "currency": "CAD"
+     },
+     "suppliers": [
+      {
+       "id": "FO-262805",
+       "name": "Consortium ad hoc formé du Groupe XYZ Civitas Inc., Michel Dubé, arpenteur-géomètre Inc. et Pierre Grondin, arpenteur-géomètre"
+      }
+     ]
+    }
+   ],
+   "contracts": [
+    {
+     "id": "104586",
+     "awardID": "104586",
+     "status": "terminated",
+     "period": {
+      "endDate": "2023-12-27T00:00:00Z"
+     },
+     "value": {
+      "amount": 1607250.5,
+      "currency": "CAD"
+     },
+     "dateSigned": "2012-08-27T00:00:00Z"
+    }
+   ]
+  }
+ ]
+}

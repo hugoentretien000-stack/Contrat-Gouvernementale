@@ -1,0 +1,240 @@
+{
+ "@context": {
+  "dcat": "http://www.w3.org/ns/dcat#",
+  "dct": "http://purl.org/dc/terms/",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/46bb2d5e-9fbd-4916-932f-ba6ad6b04995",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/46bb2d5e-9fbd-4916-932f-ba6ad6b04995/download/hebdo_20261207_20261213.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "21927863"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-14T07:13:02.096590"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-14T07:13:16.345798"
+   },
+   "dct:title": "hebdo_20261207_20261213.json"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/40ee196b-25d5-4786-a6e4-c4e301676190",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/40ee196b-25d5-4786-a6e4-c4e301676190/download/annee2009.zip"
+   },
+   "dct:format": "XML",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2015-12-17T13:59:54.900210"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2015-12-17T13:59:54.900210"
+   },
+   "dct:title": "Année 2009"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/271331f3-bbdb-42f7-a052-0c75b524287d",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/271331f3-bbdb-42f7-a052-0c75b524287d/download/seao-specificationsjson-donneesouvertes-20210330.pdf"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "278502"
+   },
+   "dcat:mediaType": "application/pdf",
+   "dct:description": "Ce document présente la structure du fichier JSON et la spécification des champs.",
+   "dct:format": "PDF",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2021-04-07T19:26:08.050500"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2021-04-07T19:26:08.050500"
+   },
+   "dct:title": "Format JSON pour les données ouvertes du SEAO"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5",
+   "@type": "dcat:Dataset",
+   "dcat:contactPoint": {
+    "@id": "_:N2bc78dff89d24a8a9578d624c8f50984"
+   },
+   "dcat:distribution": [
+    {
+     "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/44d4b475-8654-4447-9e64-ed708cc19642"
+    },
+    {
+     "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/a657c134-65d6-4a05-90ec-2d7069727b1a"
+    },
+    {
+     "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/8d309f12-3d43-4db4-8111-64d938215f06"
+    }
+   ],
+   "dcat:keyword": [
+    "Contrat",
+    "Fournisseur",
+    "Marchés publics",
+    "Concurrence"
+   ],
+   "dcat:landingPage": {
+    "@id": "https://seao.gouv.qc.ca/avis-du-jour"
+   },
+   "dct:description": "Présente des informations sur les contrats publiés sur le SEAO provenant des ministères et organismes de l’Administration gouvernementale, des organismes du réseau de l'éducation, des organismes du réseau de la santé et des services sociaux ainsi que des municipalités et des autres organismes municipaux.\r\nLes principales informations contenues dans les données ouvertes sur le SEAO concernent :\r\n\r\n* les avis d'appels d'offres en cours (fichier JSON uniquement)\r\n* les contrats conclus et l’information sur l’avis associé;\r\n* les dépenses supplémentaires associées à un contrat;\r\n* l’information finale sur les contrats terminés.\r\n\r\nDeux formats de fichier vous sont offerts, le format XML qui vous permet de consulter les données ouvertes des contrats conclus depuis 2009 ainsi que le format JSON, qui présente, à partir de mars 2021, les données ouvertes sous un format inspiré de la norme Open Contracting Data Standard. Les documents [Format XML pour les données ouvertes sur le SEAO](https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/af41596c-b07f-4664-82c8-577e1ef9a6f3/download/seao-specificationsxml-donneesouvertes-20171010.pdf) et [Format JSON pour les données ouvertes sur le SEAO](https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/271331f3-bbdb-42f7-a052-0c75b524287d/download/seao-specificationsjson-donneesouvertes-20210330.pdf) sont offerts pour appuyer le public dans la réutilisation des données. ",
+   "dct:identifier": "d23b2e02-085d-43e5-9e6e-e1d558ebfdd5",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2013-06-11T11:44:46"
+   },
+   "dct:language": "FR",
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-21T07:39:54.219312"
+   },
+   "dct:publisher": {
+    "@id": "https://www.donneesquebec.ca/organization/2c8496be-f549-4c92-8be3-867c948435c0"
+   },
+   "dct:title": "Système électronique d'appel d'offres (SEAO)"
+  },
+  {
+   "@id": "_:N2bc78dff89d24a8a9578d624c8f50984",
+   "@type": "vcard:Organization",
+   "vcard:fn": "Secrétariat du Conseil du trésor",
+   "vcard:hasEmail": {
+    "@id": "mailto:pilotageseao@sct.gouv.qc.ca"
+   }
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/organization/2c8496be-f549-4c92-8be3-867c948435c0",
+   "@type": "foaf:Agent",
+   "foaf:name": "Secrétariat du Conseil du trésor"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/c172ada8-b250-4be2-8cf2-a0c3686f9bb5",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/c172ada8-b250-4be2-8cf2-a0c3686f9bb5/download/hebdo_20261123_20261129.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "18700874"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-11-30T07:03:44.587821"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-11-30T07:03:58.344029"
+   },
+   "dct:title": "hebdo_20261123_20261129.json"
+  },
+  {
+   "@id": "https://seao.gouv.qc.ca/avis-du-jour",
+   "@type": "foaf:Document"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/f79babd4-6505-412a-82b1-77f907a690a4",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/f79babd4-6505-412a-82b1-77f907a690a4/download/mensuel_20261101_20261130.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "66562442"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-01T11:26:38.925006"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-01T11:26:53.438616"
+   },
+   "dct:title": "mensuel_20261101_20261130.json"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/4a5a3342-4d1b-47f1-a745-392df0b28445",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/4a5a3342-4d1b-47f1-a745-392df0b28445/download/mensuel_20261001_20261031.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "74212447"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-11-01T11:52:10.452835"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-11-01T11:52:28.620250"
+   },
+   "dct:title": "mensuel_20261001_20261031.json"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/de7f15ee-d877-40ad-848f-ce197bba0d78",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/de7f15ee-d877-40ad-848f-ce197bba0d78/download/hebdo_20261130_20261206.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "19050277"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-07T07:04:57.378388"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-07T07:05:15.505981"
+   },
+   "dct:title": "hebdo_20261130_20261206.json"
+  },
+  {
+   "@id": "https://www.donneesquebec.ca/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/0db816e2-0b4a-4ec4-9497-2abae5cd66c0",
+   "@type": "dcat:Distribution",
+   "dcat:accessURL": {
+    "@id": "https://www.donneesquebec.ca/recherche/dataset/d23b2e02-085d-43e5-9e6e-e1d558ebfdd5/resource/0db816e2-0b4a-4ec4-9497-2abae5cd66c0/download/hebdo_20261214_20261220.json"
+   },
+   "dcat:byteSize": {
+    "@type": "xsd:nonNegativeInteger",
+    "@value": "24395428"
+   },
+   "dcat:mediaType": "application/json",
+   "dct:format": "JSON",
+   "dct:issued": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-21T07:21:36.214935"
+   },
+   "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-21T07:21:49.826080"
+   },
+   "dct:title": "hebdo_20261214_20261220.json"
+  }
+ ]
+}
