@@ -47,6 +47,7 @@ elif [ -n "$ARCHIVE" ]; then
   git -C "$DOSSIER" remote add origin "$DEPOT"
   git -C "$DOSSIER" fetch -q origin main
   git -C "$DOSSIER" branch -q --set-upstream-to=origin/main main
+  git -C "$DOSSIER" merge -q --ff-only origin/main || echo "Attention : l'archive et GitHub ont divergé. La version de l'archive est gardée."
 else
   etape "Téléchargement du projet"
   git clone -q "$DEPOT" "$DOSSIER"
