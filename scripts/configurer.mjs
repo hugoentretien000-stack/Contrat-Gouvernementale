@@ -8,8 +8,8 @@ import { join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
 
 const QUESTIONS = {
+  DOMAINE: 'Nom de domaine, sans https:// (vide sur ton ordinateur)',
   URL_SITE: 'Adresse du site',
-  DOMAINE: 'Nom de domaine (vide en local)',
   SMTP_HOTE: 'Serveur de courriel sortant (vide pour plus tard)',
   SMTP_PORT: 'Port du serveur de courriel',
   SMTP_UTILISATEUR: 'Identifiant du courriel sortant',
@@ -33,6 +33,10 @@ export async function configurer(dossier, { silencieux = false } = {}) {
       const actuelle = secret && valeurs[cle] ? 'déjà rempli' : valeurs[cle];
       const r = (await rl.question(`${question}${actuelle ? ` [${actuelle}]` : ''} : `)).trim();
       if (r) valeurs[cle] = r;
+      if (cle === 'DOMAINE' && r) {
+        valeurs.DOMAINE = r.replace(/^https?:\/\//, '').replace(/\/.*$/, '').toLowerCase();
+        valeurs.URL_SITE = `https://${valeurs.DOMAINE}`;
+      }
     }
     rl.close();
   }
