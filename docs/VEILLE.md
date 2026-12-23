@@ -3,7 +3,7 @@
 En service depuis le 23 décembre 2026, en attendant la mise en ligne du site complet. **Gratuite** : elle utilise le compte Claude et le Gmail de Hugo.
 
 ```
-tâche programmée (matins de semaine, 7 h 12)
+tâche programmée (lundi et jeudi, 7 h 12)
    └─> scripts/veille.ts ──> SEAO et AchatsCanada
           ├─> page privée de Hugo (état : etat/veille, etat/contrats ; ses choix : suivi/…)
           └─> un courriel à Hugo, seulement s'il y a du nouveau
@@ -24,8 +24,9 @@ Les trois fichiers viennent de la base de la page (un objet par ligne : `id`, `d
 **Ordre à respecter :** envoyer le courriel d'abord, écrire l'état ensuite. Si l'envoi échoue, ne rien écrire : l'alerte repartira le lendemain.
 
 ## Limites
+- La tâche se réveille dans la conversation Claude d'origine : si Hugo l'archive ou la supprime, la veille s'arrête. Deux passages par semaine suffisent, car le SEAO publie le lundi ; chaque passage utilise un peu du forfait de Hugo.
 - Un avis québécois peut arriver jusqu'à une semaine après sa sortie (fichier du SEAO publié le lundi).
-- Si une source tombe en panne, la page l'affiche ; si la tâche ne tourne plus depuis 4 jours, la page le dit aussi.
+- Si une source tombe en panne, la page l'affiche ; si la tâche ne tourne plus depuis 5 jours, la page le dit aussi.
 - La page montre l'essentiel. Le site complet ajoute la recherche, les fiches détaillées, le dossier d'entreprise et l'archive.
 
 La page (sans aucune donnée) est dans `deploiement/page-veille.html`. Son adresse et la tâche sont notées dans `prive/NOTES.md`.

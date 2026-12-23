@@ -95,12 +95,12 @@ function dessiner(){
     $('titre').textContent=n?`${n} contrat${s(n)} de vitres ouvert${s(n)} pour toi`:'Aucun contrat de vitres ouvert pour toi en ce moment';
     const vieux=(Date.now()-new Date(V.maj))/864e5;
     $('etat').textContent=`Sources vérifiées le ${jour(V.maj)} à ${heure(V.maj)}.`;
-    $('pour').innerHTML=(n?pour.map(avis).join(''):'<div class="vide"><h3>Rien à étudier aujourd\'hui</h3><p class="doux">Tu recevras un courriel dès qu\'un nouvel avis sort. En attendant, regarde « À venir ».</p></div>')+(vieux>4?'<p class="attention"><strong>La vérification automatique a du retard.</strong> Ces avis ne sont peut-être plus à jour.</p>':'');
+    $('pour').innerHTML=(n?pour.map(avis).join(''):'<div class="vide"><h3>Rien à étudier aujourd\'hui</h3><p class="doux">Tu recevras un courriel quand un nouvel avis sera trouvé. Vérification chaque lundi et jeudi matin. En attendant, regarde « À venir ».</p></div>')+(vieux>5?'<p class="attention"><strong>La vérification automatique a du retard.</strong> Ces avis ne sont peut-être plus à jour.</p>':'');
     groupe('confirmer',conf);groupe('verifier',r('a_verifier'));groupe('autre',r('autre'));
     const ec=o.filter(a=>!suivis.includes(a)&&(a.rubrique==='ecarte'||S[a.cle]?.decision==='passer'));
     $('ecartes').hidden=!ec.length;$('ecartes').querySelector('summary').textContent=`${ec.length} avis écarté${s(ec.length)}, et pourquoi`;
     $('ecartes').querySelector('div').innerHTML=ec.map(avis).join('');
-    const N={'seao-donnees':['SEAO, données ouvertes','Tout le Québec public. Fichier publié chaque lundi : un avis peut y arriver jusqu\'à une semaine après sa sortie.'],achatscanada:['AchatsCanada','Gouvernement fédéral. Mis à jour chaque jour.']};
+    const N={'seao-donnees':['SEAO, données ouvertes','Tout le Québec public. Fichier publié chaque lundi : un avis peut y arriver jusqu\'à une semaine après sa sortie.'],achatscanada:['AchatsCanada','Gouvernement fédéral.']};
     $('sources').innerHTML=Object.entries(V.sources||{}).map(([k,e])=>`<div class="rang"><h3>${h(N[k]?.[0]||k)}</h3><p class="petit">${e.erreur?`<span class="tag">En panne</span> ${h(e.erreur)}`:`Vérifiée le ${e.verifieLe?jour(e.verifieLe):'(jamais)'}`}</p><p class="doux petit">${h(N[k]?.[1])}</p></div>`).join('');
   }
   if(C){
