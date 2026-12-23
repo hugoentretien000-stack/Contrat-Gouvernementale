@@ -15,6 +15,7 @@ Mis à jour le 23 décembre 2026. **Règle :** rien n'est « vérifié » sans a
 | Connexion, double vérification, isolation des données | Tests automatisés. |
 | Exportation et reconstruction | Archive de 11,6 Mo. Reconstruction dans un dossier et une base neufs, sans cache Docker : **80 secondes** (cible : 30 minutes). 37 tables et 24 504 avis identiques, puis tous les tests réussis dans le projet reconstruit. |
 | Dépôt public sans renseignement privé | `npm run verifier` refuse tout ce qui figure dans la liste privée ; essai fait avec un vrai numéro. |
+| Installation d'un serveur en une commande | Essayée dans un Ubuntu 24.04 neuf : installation neuve en 85 s, relance sans doublon, HTTPS, connexion dans un navigateur, pare-feu avec le bon port SSH. **Certificat public et vrai serveur pas encore essayés.** |
 | Seuils et tarifs datés | 12 valeurs confirmées à la source officielle, affichées dans Surveillance. |
 
 ## Partiel

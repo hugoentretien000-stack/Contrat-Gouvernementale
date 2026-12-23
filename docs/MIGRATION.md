@@ -1,27 +1,41 @@
 # Déployer ou changer d'hébergeur
 
-Même procédure pour la première mise en ligne et pour un déménagement. Il faut un serveur Linux avec Git, Node 22 et Docker, 2 cœurs et 4 Go de mémoire (la lecture des gros fichiers du SEAO demande environ 1 Go).
+Même procédure pour la première mise en ligne et pour un déménagement. Il faut un serveur **Ubuntu 24.04** neuf, avec 2 cœurs, 4 Go de mémoire et 40 Go de disque.
 
-## A. Reconstruire à partir de l'archive
-1. Copier l'archive sur le nouveau serveur et la décompresser.
-2. Lancer `node importer-tout.mjs`. Le script vérifie les empreintes, restaure le code, l'historique Git, le dossier privé et la base, compte les lignes de chaque table, puis démarre tout. Il s'arrête sans rien toucher si une base existe déjà.
-3. Répondre aux questions : adresse du site, domaine, courriel sortant. Ces valeurs vont seulement dans `.env`.
-4. Définir le mot de passe : `docker compose exec travailleur npm run compte`.
-
-## B. Mettre en ligne avec un domaine
+## A. Première mise en ligne
 1. Chez le registraire, faire pointer le domaine vers l'adresse IP du serveur (enregistrement A).
-2. Dans `.env` : `DOMAINE=contrats.exemple.ca` et `URL_SITE=https://contrats.exemple.ca`.
-3. Ouvrir seulement les ports 22, 80 et 443 sur le pare-feu.
-4. Lancer `docker compose --profile production up -d --build`. Caddy obtient le certificat HTTPS tout seul.
-5. Ouvrir le site, se connecter, activer la double vérification, puis envoyer un courriel d'essai dans Réglages.
-6. Dans Surveillance, vérifier que chaque source passe à « Fonctionne ».
+2. Se connecter au serveur (`ssh ubuntu@ADRESSE-IP`), puis lancer :
+   ```bash
+   curl -fsSLO https://raw.githubusercontent.com/hugoentretien000-stack/Contrat-Gouvernementale/main/deploiement/installer.sh && sudo bash installer.sh
+   ```
+3. Répondre aux questions : domaine, courriel sortant (peut attendre), puis courriel et mot de passe du compte. Ces valeurs restent sur le serveur, dans `.env` et dans la base.
+4. Ouvrir le site, activer la double vérification, puis envoyer un courriel d'essai dans Réglages.
+5. Dans Surveillance, vérifier que chaque source passe à « Fonctionne ».
 
-La première lecture du SEAO télécharge environ 3,9 Go d'historique avec 10 secondes entre les fichiers. Si la base vient de l'archive, l'historique y est déjà et seuls les nouveaux fichiers sont lus.
+Le script installe Docker, règle le pare-feu (accès à distance, 80 et 443 seulement), active les mises à jour de sécurité et obtient le certificat HTTPS. On peut le relancer sans danger.
+
+**Historique.** Une installation neuve télécharge environ 3,9 Go du SEAO, avec 10 secondes entre les fichiers. Avec l'archive privée, l'historique est déjà là.
+
+## B. Installer avec l'archive privée
+1. Depuis l'ordinateur, copier l'archive : `scp archive.zip ubuntu@ADRESSE-IP:`
+2. Sur le serveur, même commande qu'en A, en ajoutant le nom de l'archive à la fin : `sudo bash installer.sh archive.zip`.
+
+L'archive restaure la base et le dossier privé, puis le script prend la dernière version sur GitHub. Il s'arrête sans rien toucher si une base existe déjà.
+Sans Ubuntu : décompresser l'archive, lancer `node importer-tout.mjs`, puis `docker compose --profile production up -d --build`.
+
+## Commandes utiles sur le serveur
+À lancer dans `/opt/contrats-publics` :
+
+| Besoin | Commande |
+|---|---|
+| Installer la dernière version | `sudo bash deploiement/installer.sh` |
+| Changer le courriel ou le domaine | `sudo node scripts/configurer.mjs`, puis `sudo docker compose --profile production up -d` |
+| Redéfinir le mot de passe | `sudo docker compose exec travailleur npm run compte` |
 
 ## C. Quitter l'ancien hébergeur
 1. Arrêter l'ancien travailleur : `docker compose stop travailleur`. Deux travailleurs actifs enverraient les alertes en double.
-2. Faire une dernière archive : `npm run exporter-tout`.
-3. Reconstruire ailleurs (A), vérifier (B, étapes 5 et 6), puis changer l'adresse du domaine.
+2. Faire une dernière archive : bouton « Exporter tout mon projet » dans Réglages.
+3. Installer ailleurs avec l'archive (B), vérifier (A, étapes 4 et 5), puis changer l'adresse du domaine.
 4. Garder l'ancien serveur une semaine avant de le fermer.
 
 ## Ce qui dépend d'un fournisseur, et par quoi le remplacer
@@ -41,4 +55,4 @@ La première lecture du SEAO télécharge environ 3,9 Go d'historique avec 10 se
 | « La surveillance ne répond pas » | `docker compose logs travailleur --tail 50` | `docker compose restart travailleur` |
 | Une source est en panne | Message exact dans la page Surveillance | Trois nouveaux essais automatiques. Si le format a changé : corriger le connecteur et son test |
 | Aucun courriel | Réglages, « Envoyer un courriel d'essai » : l'erreur s'affiche | Corriger les valeurs `SMTP_…` dans `.env`, puis `docker compose up -d` |
-| Base perdue ou abîmée | Dernière archive : `docker compose exec travailleur ls donnees/sauvegardes` | Section A, sur un volume neuf |
+| Base perdue ou abîmée | Dernière archive : `docker compose exec travailleur ls donnees/sauvegardes` | Section B, sur un volume neuf |

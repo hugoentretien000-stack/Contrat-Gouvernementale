@@ -2,7 +2,7 @@
 
 ## Dès que Hugo donne les accès (fin de la phase 1)
 1. [x] Relier le dépôt GitHub (public) et pousser `main`.
-2. [ ] Mettre en ligne avec `docs/MIGRATION.md`, sections A et B, à partir de la dernière archive (l'historique est déjà dedans).
+2. [ ] Mettre en ligne avec `docs/MIGRATION.md`. Hugo lance lui-même `deploiement/installer.sh` : l'environnement de l'IA n'a pas d'accès SSH.
 3. [ ] Brancher le courriel sortant, envoyer un essai, puis confirmer que Hugo reçoit une vraie alerte.
 4. [ ] Brancher la surveillance externe (`SURVEILLANCE_URL`) et vérifier l'avertissement en arrêtant le travailleur.
 5. [ ] Copie externe chiffrée des sauvegardes, puis restauration réelle à partir de cette copie.
