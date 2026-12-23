@@ -12,6 +12,7 @@ export interface Ligne {
   statut: string;
   pertinence: string;
   volet_vitres: boolean;
+  batiment: 'convient' | 'a_confirmer' | 'trop_haut';
   zone: string | null;
   statut_territoire: string;
   publie_le: Date | null;
@@ -25,7 +26,7 @@ export interface Ligne {
   decision: string | null;
 }
 
-const COLONNES = `a.id, a.titre, o.nom organisme, a.numero, a.statut, a.pertinence, a.volet_vitres, a.zone, a.statut_territoire, a.publie_le, a.ferme_le, a.detecte_le,
+const COLONNES = `a.id, a.titre, o.nom organisme, a.numero, a.statut, a.pertinence, a.batiment, a.volet_vitres, a.zone, a.statut_territoire, a.publie_le, a.ferme_le, a.detecte_le,
   a.valeur_estimee, (select sum(montant) from attributions t where t.avis_id = a.id) montant, e.score, e.confiance, e.details, s.decision`;
 const DEPUIS = `from avis a join organismes_publics o on o.id = a.organisme_id left join evaluations e on e.avis_id = a.id left join suivis_avis s on s.avis_id = a.id`;
 export const OUVERT = `a.statut = 'ouvert' and (a.ferme_le is null or a.ferme_le > now())`;
@@ -63,7 +64,7 @@ const VUES: Record<string, string> = {
   suivies: `s.decision in ('etudier', 'repondre', 'surveiller') and ${OUVERT}`,
   a_verifier: `${A_VERIFIER} and ${OUVERT}`,
   terminees: `${VISIBLE} and not (${OUVERT})`,
-  ecartees: `s.decision = 'passer' or (a.pertinence = 'rejete' and ${OUVERT} and a.statut_territoire <> 'hors')`,
+  ecartees: `s.decision = 'passer' or ((a.pertinence in ('rejete', 'secondaire') or a.batiment = 'trop_haut') and ${OUVERT} and a.statut_territoire <> 'hors')`,
 };
 
 export async function occasions(c: C, f: Filtres, limite = 100): Promise<{ lignes: Ligne[]; total: number }> {
@@ -72,7 +73,7 @@ export async function occasions(c: C, f: Filtres, limite = 100): Promise<{ ligne
   const ajouter = (sql: string, v: unknown) => { valeurs.push(v); conditions.push(sql.replaceAll('?', `$${valeurs.length}`)); };
   const q = normaliser(f.q);
   if (q) ajouter("(a.recherche @@ websearch_to_tsquery('french', ?) or a.numero = ?)", q.length > 200 ? q.slice(0, 200) : q);
-  if (['coeur', 'connexe', 'secondaire'].includes(f.service ?? '')) ajouter('a.pertinence = ?', f.service);
+  if (['coeur', 'connexe'].includes(f.service ?? '')) ajouter('a.pertinence = ?', f.service);
   if (['laval', 'montreal', 'laurentides', 'lanaudiere', 'peripherie'].includes(f.zone ?? '')) ajouter('a.zone = ?', f.zone);
   const ordre = f.vue === 'terminees' ? 'a.ferme_le desc nulls last' : "a.pertinence = 'coeur' desc, a.ferme_le nulls last";
   const r = await c.query(`select ${COLONNES}, count(*) over ()::int total ${DEPUIS} where ${conditions.join(' and ')} order by ${ordre} limit ${limite}`, valeurs);
@@ -106,10 +107,10 @@ export async function fiche(c: C, id: string) {
 
 export async function aVenir(c: C) {
   const r = await c.query(
-    `select a.id, a.titre, o.nom organisme, o.id organisme_id, a.pertinence, a.zone, p.*,
+    `select a.id, a.titre, o.nom organisme, o.id organisme_id, a.pertinence, a.batiment, a.zone, p.*,
        (select string_agg(distinct fournisseur, ', ') from attributions t where t.avis_id = a.id) fournisseur, (select sum(montant) from attributions t where t.avis_id = a.id) montant
      from previsions_renouvellement p join avis a on a.id = p.avis_id join organismes_publics o on o.id = a.organisme_id
-     where ${VISIBLE} and a.statut in ('attribue', 'ferme') and p.fenetre_fin > now() and a.pertinence in ('coeur', 'connexe', 'secondaire')
+     where ${VISIBLE} and a.statut in ('attribue', 'ferme') and p.fenetre_fin > now()
      order by p.fenetre_debut, a.pertinence limit 300`,
   );
   return r.rows;

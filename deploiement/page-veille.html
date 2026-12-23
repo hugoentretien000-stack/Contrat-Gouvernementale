@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<title>Contrats de vitres</title>
+<meta name="claude:search" content="Tableau de suivi de contrats publics de lavage de vitres au Québec : avis ouverts à étudier, date de fermeture, contrats qui finissent bientôt et organismes acheteurs. Fond clair vert d'eau, grande bande vert foncé, carreaux de fenêtre qui se vident à l'approche de la fermeture. Aussi : veille d'appels d'offres, tableau de bord d'appels d'offres.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--fond:light-dark(#f1f6f4,#0c1816);--surface:light-dark(#fff,#142421);--encre:light-dark(#10231f,#e4eeeb);--encre2:light-dark(#475c57,#a5b9b3);--trait:light-dark(#c6d4cf,#2d433e);--verre:light-dark(#0b5d51,#7fd1bf);--surverre:light-dark(#fff,#08201b);--clair:light-dark(#d3e8e2,#1d3b35);--bande:light-dark(#0b5d51,#0f3d36);--laiton:light-dark(#845200,#f0be63);--laitonclair:light-dark(#fae6c0,#3a2b0d);--alerte:light-dark(#a3201a,#ff9d92);--alerteclair:light-dark(#fbdcd8,#47201c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--fond);color:var(--encre);font:17px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+.l{max-width:46rem;margin:auto;padding-inline:18px}
+header{background:var(--bande);color:#fff;padding:28px 0 76px}
+h1{font-size:clamp(1.9rem,7vw,2.7rem);line-height:1.08;font-weight:800;text-wrap:balance}
+header p{margin-top:10px;color:#d3e8e2}
+h2{font-size:1.3rem;font-weight:800;line-height:1.2;margin:44px 0 4px}
+h3{font-size:1.08rem;line-height:1.3;font-weight:700;overflow-wrap:anywhere}
+.doux{color:var(--encre2)}.petit{font-size:.92rem}
+a{color:var(--verre);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--laiton);outline-offset:2px;border-radius:4px}
+#pour{margin-top:-52px}
+.avis{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--trait)}
+#pour .avis,.vide{background:var(--surface);border:1px solid var(--trait);border-radius:6px;padding:20px 18px;margin-bottom:12px}
+.carreau{width:62px;height:72px;border:3px solid var(--verre);border-radius:4px;background:linear-gradient(to top,var(--clair) var(--p),var(--surface) 0);display:grid;place-content:center;text-align:center;font-size:.8rem;font-weight:600;line-height:1.05}
+.carreau b{font-size:1.55rem;font-weight:800}
+.carreau.presse{border-color:var(--alerte)}
+.infos{display:grid;gap:4px}
+.motif{margin-top:6px;padding:8px 12px;background:var(--clair);border-radius:4px;font-size:.92rem}
+.confirmer .motif,.motif.doute{background:var(--laitonclair)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.b{font:inherit;font-weight:700;min-height:46px;padding:9px 18px;border-radius:5px;border:2px solid var(--verre);background:transparent;color:var(--verre);cursor:pointer;text-decoration:none;display:inline-grid;place-items:center}
+.b.plein,.b[aria-pressed=true]{background:var(--verre);color:var(--surverre)}
+.onglets{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 8px}
+.rang{padding:14px 0;border-top:1px solid var(--trait);display:grid;gap:2px}
+.haut{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.haut b{white-space:nowrap}
+.tag{display:inline-block;background:var(--laitonclair);border-radius:3px;padding:1px 8px;font-size:.86rem;font-weight:600}
+.tag.ok{background:var(--clair)}
+details{border-top:1px solid var(--trait);padding:6px 0}
+summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px}
+.attention{background:var(--alerteclair);border-radius:5px;padding:12px 16px;margin-top:16px;color:var(--encre)}
+footer{margin:44px 0 60px;padding-top:16px;border-top:1px solid var(--trait)}
+</style>
+</head>
+<body>
+<header><div class="l"><h1 id="titre">Contrats de vitres</h1><p id="etat">Chargement…</p></div></header>
+<main class="l">
+  <section id="pour" aria-live="polite"></section>
+  <section id="confirmer" class="confirmer" hidden><h2>Hauteur à confirmer</h2><p class="doux petit">Du lavage de vitres, mais l'avis ne dit pas la hauteur. Regarde les documents avant de décider.</p><div></div></section>
+  <section id="verifier" class="confirmer" hidden><h2>À vérifier</h2><p class="doux petit">Il manque une preuve ou une précision.</p><div></div></section>
+  <section id="autre" hidden><h2>Tes autres services</h2><div></div></section>
+  <section><h2>À venir</h2><p class="doux petit">Contrats de vitres en cours et moment probable du prochain appel d'offres. Ces dates sont des <strong>estimations</strong> : appelle l'organisme pour confirmer.</p>
+    <div class="onglets" id="onglets"><button class="b" type="button" id="o-tous" aria-pressed="true">Tous</button><button class="b" type="button" id="o-surs" aria-pressed="false">Petits bâtiments seulement</button></div><div id="venir"></div></section>
+  <section><h2>Qui fait laver ses vitres</h2><p class="doux petit">Les acheteurs publics près de chez toi, avec leur dernier contrat connu. Fais-toi connaître : beaucoup de petits contrats se donnent sur invitation.</p><div id="acheteurs"></div></section>
+  <section style="margin-top:44px"><details id="ecartes" hidden><summary></summary><p class="doux petit">Trop haut, ou pas du lavage de vitres. Si l'un d'eux t'intéresse quand même, choisis « Je l'étudie ».</p><div></div></details>
+  <details><summary>Les sources</summary><div id="sources"></div></details></section>
+  <footer class="doux petit"><p>Vérifie toujours la date et les addendas sur l'avis officiel. Rien n'est jamais déposé ni signé à ta place.</p><p>Données : SEAO, Secrétariat du Conseil du trésor (CC-BY 4.0). Contient de l'information visée par la Licence du gouvernement ouvert – Canada.</p></footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const h=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const url=v=>/^https:\/\//.test(v||'')?h(v):null;
+const TZ={timeZone:'America/Toronto'};
+const quand=(v,o)=>new Intl.DateTimeFormat('fr-CA',{...TZ,...o}).format(new Date(v));
+const jour=v=>quand(v,{day:'numeric',month:'long',year:'numeric'});
+const mois=v=>quand(v,{month:'long',year:'numeric'});
+const heure=v=>{const [a,b]=quand(v,{hour:'numeric',minute:'2-digit',hourCycle:'h23'}).match(/\d+/g);return `${+a}\u00a0h\u00a0${b}`};
+const civil=v=>Date.parse(new Intl.DateTimeFormat('en-CA',{...TZ}).format(v)+'T00:00Z')/864e5;
+const reste=v=>Math.round(civil(new Date(v))-civil(new Date()));
+const argent=n=>n==null?'montant non publié':new Intl.NumberFormat('fr-CA',{maximumFractionDigits:0}).format(n)+' $';
+const s=n=>n>1?'s':'';
+const org=v=>h(String(v??'').replace(/\s*-{2,}\s*/g,' '));
+let V=null,C=null,S={},db=null,surs=false;
+
+const carreau=a=>{
+  if(!a.fermeLe)return '<div class="carreau" style="--p:0%"><b>?</b></div>';
+  const j=reste(a.fermeLe),t=Math.max(j,a.publieLe?Math.round(civil(new Date(a.fermeLe))-civil(new Date(a.publieLe))):45,1);
+  return `<div class="carreau ${j<=3?'presse':''}" style="--p:${Math.max(6,100*j/t)}%"><b>${j}</b>jour${s(j)}</div>`};
+const avis=a=>{
+  const d=S[a.cle]?.decision,u=url(a.lien);
+  return `<article class="avis">${carreau(a)}<div class="infos"><h3>${h(a.titre)}</h3><p>${org(a.organisme)}${a.secteur?`<br><span class="doux">${h(a.secteur)}</span>`:''}</p><p><strong>${a.fermeLe?`Ferme le ${jour(a.fermeLe)} à ${heure(a.fermeLe)}`:'Fermeture non précisée'}</strong></p><p class="doux petit">Numéro ${h(a.numero)}${a.valeur?`. Valeur estimée : ${argent(a.valeur)}`:''}</p><p class="motif">${h(a.motif)}.</p><div class="actions">${u?`<a class="b plein" href="${u}" target="_blank" rel="noreferrer">Ouvrir l'avis officiel</a>`:''}<button class="b" type="button" data-c="${h(a.cle)}" data-d="etudier" aria-pressed="${d==='etudier'}">Je l'étudie</button><button class="b" type="button" data-c="${h(a.cle)}" data-d="passer" aria-pressed="${d==='passer'}">Je passe</button></div></div></article>`};
+const groupe=(id,l)=>{const e=$(id);e.hidden=!l.length;e.querySelector('div').innerHTML=l.map(avis).join('')};
+const etiquette=c=>c.batiment==='convient'?'<span class="tag ok">Petits bâtiments</span>':'<span class="tag">Hauteur à confirmer</span>';
+
+function dessiner(){
+  if(V){
+    const o=V.ouverts.filter(a=>!a.fermeLe||new Date(a.fermeLe)>new Date());
+    const r=k=>o.filter(a=>a.rubrique===k&&S[a.cle]?.decision!=='passer');
+    const suivis=o.filter(a=>a.rubrique==='ecarte'&&S[a.cle]?.decision==='etudier');
+    const pour=[...r('pour_toi'),...suivis],conf=r('a_confirmer');
+    const n=pour.length;
+    $('titre').textContent=n?`${n} contrat${s(n)} de vitres ouvert${s(n)} pour toi`:'Aucun contrat de vitres ouvert pour toi en ce moment';
+    const vieux=(Date.now()-new Date(V.maj))/864e5;
+    $('etat').textContent=`Sources vérifiées le ${jour(V.maj)} à ${heure(V.maj)}.`;
+    $('pour').innerHTML=(n?pour.map(avis).join(''):'<div class="vide"><h3>Rien à étudier aujourd\'hui</h3><p class="doux">Tu recevras un courriel dès qu\'un nouvel avis sort. En attendant, regarde « À venir ».</p></div>')+(vieux>4?'<p class="attention"><strong>La vérification automatique a du retard.</strong> Ces avis ne sont peut-être plus à jour.</p>':'');
+    groupe('confirmer',conf);groupe('verifier',r('a_verifier'));groupe('autre',r('autre'));
+    const ec=o.filter(a=>!suivis.includes(a)&&(a.rubrique==='ecarte'||S[a.cle]?.decision==='passer'));
+    $('ecartes').hidden=!ec.length;$('ecartes').querySelector('summary').textContent=`${ec.length} avis écarté${s(ec.length)}, et pourquoi`;
+    $('ecartes').querySelector('div').innerHTML=ec.map(avis).join('');
+    const N={'seao-donnees':['SEAO, données ouvertes','Tout le Québec public. Fichier publié chaque lundi : un avis peut y arriver jusqu\'à une semaine après sa sortie.'],achatscanada:['AchatsCanada','Gouvernement fédéral. Mis à jour chaque jour.']};
+    $('sources').innerHTML=Object.entries(V.sources||{}).map(([k,e])=>`<div class="rang"><h3>${h(N[k]?.[0]||k)}</h3><p class="petit">${e.erreur?`<span class="tag">En panne</span> ${h(e.erreur)}`:`Vérifiée le ${e.verifieLe?jour(e.verifieLe):'(jamais)'}`}</p><p class="doux petit">${h(N[k]?.[1])}</p></div>`).join('');
+  }
+  if(C){
+    const vitres=C.contrats.filter(c=>c.pertinence==='coeur'&&c.batiment!=='trop_haut');
+    const l=vitres.filter(c=>c.fin&&new Date(c.fin)>new Date()&&(!surs||c.batiment==='convient')).sort((a,b)=>a.prochainDebut<b.prochainDebut?-1:1);
+    $('venir').innerHTML=l.map(c=>{const m=c.fournisseurs.reduce((t,f)=>t+(f.montant||0),0),u=url(c.lien),actuel=new Date(c.prochainDebut)<=new Date();
+      return `<div class="rang"><div class="haut"><h3>${org(c.organisme)}</h3><b>${actuel?'Dès maintenant':h(mois(c.prochainDebut))}</b></div><p>${h(c.titre)}</p><p class="petit">Contrat actuel jusqu'au ${jour(c.fin)}. Prochain appel estimé entre ${mois(c.prochainDebut)} et ${mois(c.prochainFin)}.</p><p class="doux petit">${h([...new Set(c.fournisseurs.map(f=>f.nom))].join(', ')||'Fournisseur non publié')}, ${argent(m||null)}${c.soumissionnaires?`, ${c.soumissionnaires} soumissionnaire${s(c.soumissionnaires)}`:''}</p><p class="petit">${etiquette(c)} ${c.secteur?h(c.secteur):''} ${u?`<a href="${u}" target="_blank" rel="noreferrer">Voir le contrat</a>`:''}</p></div>`}).join('')||'<p class="rang doux">Aucun contrat dans cette liste.</p>';
+    const g=new Map();for(const c of vitres){const x=g.get(c.organisme)||{n:0,c};x.n++;if((c.attribueLe||'')>(x.c.attribueLe||''))x.c=c;g.set(c.organisme,x)}
+    const ac=[...g].sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0])).map(([o,{n,c}])=>{const m=c.fournisseurs.reduce((t,f)=>t+(f.montant||0),0);
+      return `<div class="rang"><div class="haut"><h3>${org(o)}</h3><b>${n} contrat${s(n)}</b></div><p class="petit">${c.attribueLe?`Dernier : ${mois(c.attribueLe)}, `:''}${h([...new Set(c.fournisseurs.map(f=>f.nom))].join(', ')||'fournisseur non publié')}, ${argent(m||null)}</p><p class="petit">${etiquette(c)} ${c.secteur?h(c.secteur):''}</p></div>`});
+    const ouvert=$('acheteurs').querySelector('details')?.open;
+    $('acheteurs').innerHTML=ac.slice(0,12).join('')+(ac.length>12?`<details ${ouvert?'open':''}><summary>Voir les ${ac.length-12} autres</summary>${ac.slice(12).join('')}</details>`:'');
+  }
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='o-tous'||b.id==='o-surs'){surs=b.id==='o-surs';$('o-tous').setAttribute('aria-pressed',!surs);$('o-surs').setAttribute('aria-pressed',surs);dessiner();return}
+  const {c,d}=b.dataset;if(!c||!db)return;
+  const n=S[c]?.decision===d?null:d;b.disabled=true;
+  try{await db.doc('suivi/'+c).set({decision:n,le:new Date().toISOString()})}catch{b.textContent='Pas enregistré, réessaie';b.disabled=false}
+});
+(async()=>{
+  db=await window.claude?.use?.('db');
+  const rate=()=>{if(!V)$('etat').textContent='Impossible de lire tes données. Ferme la page et rouvre-la dans quelques minutes.'};
+  if(!db)return rate();
+  const t=setTimeout(rate,15e3);
+  db.doc('etat/veille').onSnapshot(x=>{clearTimeout(t);if(x.exists){V=x.data();dessiner()}else rate()},rate);
+  db.doc('etat/contrats').onSnapshot(x=>{if(x.exists){C=x.data();dessiner()}},()=>{});
+  db.collection('suivi').onSnapshot(q=>{S=Object.fromEntries(q.docs.map(x=>[x.id,x.data()]));dessiner()},()=>{});
+})();
+}
+</script>
+</body>
+</html>

@@ -18,6 +18,7 @@ beforeAll(async () => {
     autre('1', { titre: 'Lavage de vitres été' }), autre('2', { titre: 'Lavage de vitres', typeProcedure: null }), autre('3', { titre: 'Déneigement' }),
     autre('4', { titre: 'Nettoyage extérieur', fermeLe: dans(3) }), autre('5', { titre: 'Entretien divers', description: 'avec lavage des vitres' }),
     autre('6', { titre: 'Lavage de vitres', statut: 'attribue', fermeLe: dans(-300), finContrat: dans(400), attributions: [{ identifiant: 'x', fournisseur: 'F', montant: 1000 }] }),
+    autre('7', { titre: 'Entretien ménager' }), autre('8', { titre: 'Lavage de vitres de la tour' }),
   ]);
   await evaluerOuverts(bd.pool);
 });
@@ -45,7 +46,8 @@ test('la recherche ignore les accents et trouve le numéro', async () => {
   expect((await lire((c) => occasions(c, { q: "' or 1=1 --" }))).lignes).toHaveLength(0);
 });
 test('un rejet reste consultable avec son motif', async () => {
-  expect(numeros((await lire((c) => occasions(c, { vue: 'ecartees' }))).lignes)).toEqual(['3']);
+  // Déneigement, entretien ménager sans vitres, et une tour : Hugo ne fait que des vitres, 4 étages ou moins.
+  expect(numeros((await lire((c) => occasions(c, { vue: 'ecartees' }))).lignes)).toEqual(['3', '7', '8']);
 });
 test('fiche, à venir et organismes se lisent sous le rôle restreint', async () => {
   const [l] = (await lire((c) => occasions(c, { vue: 'terminees' }))).lignes;

@@ -53,6 +53,7 @@ export default async function Page({ params }: P) {
           <h2>Est-ce pour nous ?</h2>
           {suggestion && <p><strong>{NOMS_DECISION[suggestion]}.</strong> Score {a.score} sur 100, établi avec {a.confiance} % des critères connus.</p>}
           <ul className="puces">{(suggestion ? a.details.raisons : a.motifs).map((r: string) => <li key={r}>{r}</li>)}</ul>
+          {a.batiment_raison && a.pertinence !== 'secondaire' && a.pertinence !== 'rejete' && <p className={`note ${a.batiment === 'trop_haut' ? 'alerte' : a.batiment === 'a_confirmer' ? 'attention' : ''}`}>{a.batiment === 'trop_haut' ? 'Trop haut pour toi. ' : ''}{a.batiment_raison}.</p>}
           {suggestion && <p>Principal risque : {a.details.risque.charAt(0).toLowerCase() + a.details.risque.slice(1)}.</p>}
           {suggestion && a.admissibilite === 'information_manquante' && <p className="doux petit">Admissibilité inconnue : les exigences sont dans les documents, à lire sur le site officiel.</p>}
         </section>

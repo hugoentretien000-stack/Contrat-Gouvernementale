@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type pg from 'pg';
+import { jugerBatiment } from '@/noyau/batiment';
 import { classer, VERSION_FILTRE } from '@/noyau/filtre';
 import { sontDoublons } from '@/noyau/doublons';
 import { verifierPortee } from '@/noyau/portee';
@@ -82,6 +83,7 @@ async function importerUn(c: pg.PoolClient, sourceId: string, sourceStatut: 'off
   const options = a.optionsMois?.length ? a.optionsMois : (ancien?.options_mois ?? []);
 
   const classement = classer({ titre: valeurs.titre as string, description: valeurs.description as string | null, lots: a.lots?.map((l) => l.titre), codes, nature: valeurs.nature as never });
+  const batiment = jugerBatiment({ titre: valeurs.titre as string, organisme: a.organisme.nom, lots: a.lots?.map((l) => l.titre) });
   const lieu = situer({ ville: a.organisme.ville, codePostal: a.organisme.codePostal, regions, organisme: a.organisme.nom, texte: valeurs.titre as string });
   const portee = verifierPortee({ organisme: a.organisme.nom, lienOfficiel: valeurs.lien_officiel as string | null, typeProcedure: valeurs.type_procedure as string | null, sourceStatut });
   const organismeId = await trouverOrganisme(c, a.organisme, lieu.zone);
@@ -92,6 +94,7 @@ async function importerUn(c: pg.PoolClient, sourceId: string, sourceStatut: 'off
     codes, regions, options_mois: options, zone: lieu.zone, statut_territoire: lieu.statut,
     processus_public_verifie: portee.verifie, preuve_manques: portee.manques,
     pertinence: classement.pertinence, volet_vitres: classement.voletVitres, motifs: classement.motifs, version_filtre: VERSION_FILTRE,
+    batiment: batiment.verdict, batiment_raison: batiment.raison,
     empreinte, version_source_le: perimee ? ancien.version_source_le : (a.versionLe ?? null), doublon_de: doublonDe,
     detecte_le: ancien?.detecte_le ?? maintenant, modifie_le: maintenant,
     texte_recherche: normaliser([valeurs.titre, a.organisme.nom, a.numero, valeurs.description, ...(a.lots ?? []).map((l) => l.titre), ...regions].join(' ')).slice(0, 20_000),
@@ -114,6 +117,9 @@ async function importerUn(c: pg.PoolClient, sourceId: string, sourceStatut: 'off
     if (r.rowCount) nouveauxDocuments.push(d.titre);
   }
   if (ancien && nouveauxDocuments.length) changements.documents = { avant: null, apres: nouveauxDocuments.join(', ') };
+  // Chaque publication donne la liste complète des contrats, parfois sous de nouveaux numéros. On remplace, sinon les montants doublent.
+  if (perimee && ancien.statut === 'attribue') a = { ...a, attributions: [] };
+  if (a.attributions?.length) await c.query('delete from attributions where avis_id = $1 and identifiant <> all($2)', [id, a.attributions.map((x) => x.identifiant)]);
   for (const x of a.attributions ?? []) {
     await c.query(
       `insert into attributions (avis_id, identifiant, fournisseur, fournisseur_neq, montant, attribue_le, debut, fin, lot) values ($1, $2, $3, $4, $5, $6, $7, $8, $9)
@@ -190,16 +196,17 @@ export async function importer(pool: pg.Pool, sourceId: string, avis: AvisNormal
 /** Applique le filtre actuel aux avis classés par une version plus ancienne. Les corrections de Hugo, gardées à part, ne bougent pas. */
 export async function reclasser(pool: pg.Pool): Promise<number> {
   const { rows } = await pool.query(
-    `select a.id, a.titre, a.description, a.codes, a.nature, array(select l.titre from lots l where l.avis_id = a.id order by l.numero) lots
-     from avis a where a.version_filtre < $1`,
+    `select a.id, a.titre, a.description, a.codes, a.nature, o.nom organisme, array(select l.titre from lots l where l.avis_id = a.id order by l.numero) lots
+     from avis a join organismes_publics o on o.id = a.organisme_id where a.version_filtre < $1`,
     [VERSION_FILTRE],
   );
-  const c = rows.map((a) => ({ id: a.id, ...classer(a) }));
+  const c = rows.map((a) => ({ id: a.id, ...classer(a), b: jugerBatiment(a) }));
   for (let i = 0; i < c.length; i += 1_000) {
-    const lot = c.slice(i, i + 1_000).map((x) => ({ id: x.id, pertinence: x.pertinence, volet_vitres: x.voletVitres, motifs: x.motifs }));
+    const lot = c.slice(i, i + 1_000).map((x) => ({ id: x.id, pertinence: x.pertinence, volet_vitres: x.voletVitres, motifs: x.motifs, batiment: x.b.verdict, raison: x.b.raison }));
     await pool.query(
-      `update avis a set pertinence = x.pertinence, volet_vitres = x.volet_vitres, motifs = array(select jsonb_array_elements_text(x.motifs)), version_filtre = $2
-       from jsonb_to_recordset($1::jsonb) x(id uuid, pertinence text, volet_vitres boolean, motifs jsonb) where a.id = x.id`,
+      `update avis a set pertinence = x.pertinence, volet_vitres = x.volet_vitres, motifs = array(select jsonb_array_elements_text(x.motifs)), version_filtre = $2,
+         batiment = x.batiment, batiment_raison = x.raison
+       from jsonb_to_recordset($1::jsonb) x(id uuid, pertinence text, volet_vitres boolean, motifs jsonb, batiment text, raison text) where a.id = x.id`,
       [JSON.stringify(lot), VERSION_FILTRE],
     );
   }

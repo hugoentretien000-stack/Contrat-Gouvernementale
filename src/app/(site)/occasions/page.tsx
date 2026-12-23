@@ -23,7 +23,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
       <form className="filtres" action="/occasions">
         <input type="hidden" name="vue" value={f.vue} />
         <label className="champ">Chercher<input name="q" type="search" defaultValue={f.q} placeholder="Ville, organisme ou numéro" /></label>
-        <label className="champ">Service<select name="service" defaultValue={f.service ?? ''}><option value="">Tous</option><option value="coeur">Vitres</option><option value="connexe">Connexes</option><option value="secondaire">Ménager</option></select></label>
+        <label className="champ">Service<select name="service" defaultValue={f.service ?? ''}><option value="">Tous</option><option value="coeur">Vitres</option><option value="connexe">Connexes</option></select></label>
         <label className="champ">Secteur<select name="zone" defaultValue={f.zone ?? ''}><option value="">Tous</option>{Object.entries(NOMS_ZONES).map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></label>
         <button className="bouton">Chercher</button>
       </form>

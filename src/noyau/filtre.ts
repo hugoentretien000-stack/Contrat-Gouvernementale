@@ -17,8 +17,8 @@ export interface Classement {
   motifs: string[];
 }
 
-/** À augmenter quand une règle change : permet de reclasser les avis déjà importés. */
-export const VERSION_FILTRE = 3;
+/** À augmenter quand une règle change (ici ou dans batiment.ts) : permet de reclasser les avis déjà importés. */
+export const VERSION_FILTRE = 4;
 
 // Tous les motifs s'appliquent à un texte normalisé (minuscules, sans accents ni ponctuation).
 const VERBE = '(?:lavages?|nettoyages?|nettoyer|laver|laveurs?)';

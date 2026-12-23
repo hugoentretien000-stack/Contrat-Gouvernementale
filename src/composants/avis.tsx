@@ -41,7 +41,7 @@ export function LigneAvis({ a }: { a: Ligne }) {
           <h3>{a.titre}</h3>
           <p className="doux">{a.organisme}</p>
           <p className="rangee petit">
-            <span className={`etiquette ${a.pertinence === 'a_verifier' ? 'attention' : ''}`}>{NOMS_PERTINENCE[a.pertinence]}{a.volet_vitres ? ' avec vitres' : ''}</span>
+            <span className={`etiquette ${a.pertinence === 'a_verifier' ? 'attention' : ''}`}>{NOMS_PERTINENCE[a.pertinence]}{a.volet_vitres ? ' avec vitres' : ''}</span>{a.batiment === 'a_confirmer' && a.pertinence === 'coeur' && <span className="etiquette attention">Hauteur à confirmer</span>}{a.batiment === 'trop_haut' && <span className="etiquette alerte">Trop haut</span>}
             <span>{nomZone(a.zone)}</span>
             {a.ferme_le && <span>{ouvert ? 'Ferme' : 'Fermé'} le {afficherDate(a.ferme_le)}</span>}
             {(a.montant ?? a.valeur_estimee) !== null && <span>{afficherMontant(a.montant ?? a.valeur_estimee)}</span>}

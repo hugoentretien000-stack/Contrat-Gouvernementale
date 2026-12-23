@@ -89,7 +89,7 @@ describe('heures silencieuses', () => {
 
 describe('résumé du matin', () => {
   test('regroupe les avis moins urgents', async () => {
-    await arrivee({ identifiantSource: '1', numero: '1', titre: 'Entretien ménager' });
+    await arrivee({ identifiantSource: '1', numero: '1', titre: 'Nettoyage de gouttières' });
     await arrivee({ identifiantSource: '2', numero: '2', titre: 'Nettoyage extérieur', organisme: { nom: 'Autre organisme', ville: 'Laval' } });
     await envoyerImmediates(bd.pool, envoyer, jour);
     expect(envois).toHaveLength(0);
@@ -97,7 +97,12 @@ describe('résumé du matin', () => {
     expect(envois).toHaveLength(0); // 10 h : ce n'est pas l'heure du résumé
     await envoyerResume(bd.pool, envoyer, matin);
     expect(envois).toHaveLength(1);
-    expect(envois[0]!.texte).toMatch(/Entretien ménager[^]*Nettoyage extérieur|Nettoyage extérieur[^]*Entretien ménager/);
+    expect(envois[0]!.texte).toMatch(/Nettoyage de gouttières[^]*Nettoyage extérieur|Nettoyage extérieur[^]*Nettoyage de gouttières/);
+  });
+  test('entretien ménager sans vitres ou bâtiment trop haut : aucun message', async () => {
+    await arrivee({ identifiantSource: '1', numero: '1', titre: 'Entretien ménager' });
+    await arrivee({ identifiantSource: '2', numero: '2', titre: 'Lavage de vitres, bâtiments de 4 étages et plus' });
+    expect((await bd.pool.query('select count(*)::int n from notifications')).rows[0].n).toBe(0);
   });
   test("rien d'utile : aucun message", async () => {
     await envoyerResume(bd.pool, envoyer, matin);

@@ -107,3 +107,24 @@ test('quand le filtre change, les avis déjà en base sont reclassés sans relir
   expect((await tous())[0].detecte_le).toEqual(maintenant);
   expect(await reclasser(bd.pool)).toBe(0);
 });
+
+test('le SEAO republie un contrat sous un nouveau numéro : il remplace l’ancien, sans compter deux fois le montant', async () => {
+  // Cas réel : Santé Québec Laval, 2024-0608-AO, puis Ville de Mont-Royal, SMP-2024-20.
+  const contrat = (versionLe: string, attributions: { identifiant: string; fournisseur: string; montant: number }[]) => avisSynthetique({ statut: 'attribue', versionLe: new Date(versionLe), attributions });
+  await importer(bd.pool, 'off', [contrat('2024-04-22T12:00:00Z', [{ identifiant: '3263395', fournisseur: 'F', montant: 82422.42 }])], maintenant);
+  await importer(bd.pool, 'off', [contrat('2025-04-03T12:00:00Z', [{ identifiant: '701843', fournisseur: 'F', montant: 82422.42 }])], maintenant);
+  const lire = async () => (await bd.pool.query('select identifiant, montant from attributions')).rows;
+  expect(await lire()).toEqual([{ identifiant: '701843', montant: 82422.42 }]);
+  // Une version plus ancienne, relue plus tard, ne ramène pas l'ancien contrat.
+  await importer(bd.pool, 'off', [contrat('2024-04-22T12:00:00Z', [{ identifiant: '3263395', fournisseur: 'F', montant: 82422.42 }])], maintenant);
+  expect(await lire()).toEqual([{ identifiant: '701843', montant: 82422.42 }]);
+});
+
+test('chaque avis dit si le bâtiment convient à Hugo, et un changement de règle s’applique aux anciens', async () => {
+  await importer(bd.pool, 'off', [avisSynthetique({ titre: 'Lavage de vitres de l’école' }), avisSynthetique({ identifiantSource: '2', numero: '2', titre: 'Lavage de vitres de la tour' })], maintenant);
+  const lire = async () => (await tous()).map((a) => a.batiment).sort();
+  expect(await lire()).toEqual(['convient', 'trop_haut']);
+  await bd.pool.query("update avis set version_filtre = 0, batiment = 'a_confirmer'");
+  await reclasser(bd.pool);
+  expect(await lire()).toEqual(['convient', 'trop_haut']);
+});

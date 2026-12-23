@@ -6,8 +6,8 @@ import type { Expediteur, Message } from './courriel';
 
 const SEUILS_RAPPEL = [1, 3, 7, 14];
 
-/** Ce qui peut être montré comme occasion : preuve publique, territoire, pertinence, encore ouvert, pas un doublon. */
-export const VISIBLE = `a.doublon_de is null and a.processus_public_verifie and a.pertinence in ('coeur', 'connexe', 'secondaire') and a.statut_territoire <> 'hors'`;
+/** Ce qui peut être montré comme occasion : preuve publique, territoire, un service que Hugo offre, 4 étages ou moins (ou hauteur à confirmer), pas un doublon. */
+export const VISIBLE = `a.doublon_de is null and a.processus_public_verifie and a.pertinence in ('coeur', 'connexe') and a.batiment <> 'trop_haut' and a.statut_territoire <> 'hors'`;
 
 export async function preparerNotifications(pool: pg.Pool, maintenant = new Date()): Promise<void> {
   // Nouveautés. Immédiat : cœur de métier dans le territoire. Le reste attend le résumé du matin.
@@ -16,7 +16,7 @@ export async function preparerNotifications(pool: pg.Pool, maintenant = new Date
      select p.organisation_id, a.id, 'nouveau', 'nouveau:' || a.id, a.titre,
        case when ${VISIBLE} and a.pertinence = 'coeur' and a.statut_territoire in ('dans', 'inconnu') then 'immediate' else 'resume' end, $1
      from avis a cross join profil_entreprise p
-     where a.doublon_de is null and a.pertinence <> 'rejete' and a.statut_territoire <> 'hors' and a.statut = 'ouvert'
+     where a.doublon_de is null and a.pertinence in ('coeur', 'connexe', 'a_verifier') and a.batiment <> 'trop_haut' and a.statut_territoire <> 'hors' and a.statut = 'ouvert'
        and (a.ferme_le is null or a.ferme_le > $1)
        and (a.zone is null or a.zone = 'peripherie' or a.zone = any(p.zones))
      on conflict (organisation_id, cle) do nothing`,
